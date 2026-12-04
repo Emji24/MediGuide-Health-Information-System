@@ -1,83 +1,76 @@
-
 # MediGuide – Health Information System
 
-## Project Overview
+MediGuide is an educational, rule-based health information system for the IT 405 Logic Programming course at Southern Leyte State University – San Juan Campus. It recognizes symptom labels and selected English, Tagalog, and Cebuano descriptions, then shows related health information. It does not diagnose, prescribe, or replace professional care.
 
-MediGuide is a rule-based health information system developed for IT 405 – Logic Programming at Southern Leyte State University – San Juan Campus.
+## Requirements
 
-The system uses SWI-Prolog to evaluate user-provided symptoms, apply logical rules, and provide relevant educational health information.
+- Windows 10 or later
+- SWI-Prolog 8.4 or later, with `swipl` available on `PATH` or installed in the standard Program Files folder
+- A modern browser
 
-MediGuide is intended for educational purposes only and is not a substitute for professional medical diagnosis or treatment.
+The application uses SWI-Prolog's bundled HTTP libraries. It has no Node.js or third-party Prolog package requirement.
 
-## Project Objectives
+## Install and run
 
-- Implement a structured health knowledge base using Prolog facts and rules.
-- Apply logical reasoning to evaluate user-provided symptoms.
-- Provide an accessible interface for browsing health information.
+1. Install SWI-Prolog. `start.bat` searches `PATH` and the standard Program Files installation folders.
+2. Clone or download this repository.
+3. Double-click `start.bat`, or run the following from the repository root:
 
-## Planned Features
+   ```bat
+   swipl -q -s src/prolog/web_server.pl -g "web_server:start,thread_get_message(_)" -t halt
+   ```
 
-- Dashboard
-- Symptom Checker
-- Health Knowledge Base
-- Prolog Reasoning Engine
-- Input Validation and Emergency Warning
-- Health Library
-- Automated Testing
+4. Open <http://localhost:8080/>. The server uses the dashboard in `index.html` when it has content and falls back to the symptom checker while that page is empty. Use Ctrl+C in the server window to stop it.
 
-## Technology Stack
+The server listens on `127.0.0.1` only. If port 8080 is occupied, start it from the Prolog prompt with a different port:
 
-- SWI-Prolog
-- HTML
-- CSS
-- JavaScript
-- CSV
-- Git and GitHub
-- Visual Studio Code
+```prolog
+?- use_module('src/prolog/web_server.pl').
+?- web_server:start(8081).
+```
 
-## Project Structure
+Then open `http://localhost:8081/` and stop it with `web_server:stop(8081).`.
 
-    MediGuide-Health-Information-System/
-    ├── README.md
-    ├── src/
-    │   ├── prolog/
-    │   └── frontend/
-    ├── tests/
-    ├── docs/
-    └── assets/
-        └── screenshots/
+## API
 
-## Logic Programming Concepts
+- `GET /api/symptoms` returns `{ "symptoms": [...] }` from the shared English, Tagalog, and Cebuano catalog.
+- `GET /api/catalog` returns `{ "topics": [...] }` with health-library guidance.
+- `POST /api/analyze` accepts either `{ "text": "I have a headache" }` or `{ "symptoms": ["headache", "fever"] }`.
 
-- Facts and Rules
-- Unification
-- Backtracking
-- Recursion
-- List Processing
-- Knowledge Representation
+Analysis responses include `recognized`, `status`, `accepted`, `unknown`, `invalid_count`, `duplicates`, `warnings`, `results`, and `disclaimer`. Natural-language text is limited to 2,000 characters; symptom arrays are limited to 50 entries. Emergency signs produce warnings and suppress ordinary topic results. Empty, unknown, and invalid symptom labels are represented in the response status and validation fields.
 
-## Installation and Usage
+## Architecture
 
-Installation instructions will be added once the core system is implemented and tested.
+The browser pages and assets are served from `src/frontend/`. `web_server.pl` defines HTTP routes and delegates symptom text to `language.pl`. `main.pl` composes the knowledge base, validation, emergency checks, catalog, and rules modules into the analysis and library API. The knowledge base and symptom catalog provide facts; the rules module ranks topic matches. Tests are in `tests/` and use SWI-Prolog's PlUnit framework.
 
-## Sample Prolog Queries
+```text
+Browser → web_server.pl → main.pl
+                         ├─ language.pl / symptom_catalog.pl
+                         ├─ validation.pl / emergency.pl
+                         └─ knowledge_base.pl → rules.pl
+```
 
-Sample queries and expected outputs will be documented after the reasoning engine is implemented.
+## Run automated tests
 
-## Group Members
+From the repository root:
 
-Group members and their assigned responsibilities will be listed here.
+```bat
+swipl -q -s tests/mediguide_tests.pl -g run_tests -t halt
+swipl -q -s tests/validation_emergency_tests.pl -g run_tests -t halt
+swipl -q -s tests/language_flexible_tests.pl -g run_tests -t halt
+swipl -q -s tests/catalog_coverage_tests.pl -g run_tests -t halt
+swipl -q -s tests/main_system_tests.pl -g run_tests -t halt
+swipl -q -s tests/server_integration_tests.pl -g run_tests -t halt
+```
 
-## Project Status
+The integration suite starts a local HTTP server on port 18080. Close any other process using that port before running it.
 
-Under Development
+## Educational and safety note
 
-## Course Information
+Matches are educational topic associations, not diagnoses or estimates of likelihood. The symptom catalog and emergency warnings are illustrative and not exhaustive. For severe or sudden symptoms, seek emergency help; for personal health concerns, consult a qualified healthcare professional.
+
+## Course information
 
 - Course: IT 405 – Logic Programming
 - Institution: Southern Leyte State University
 - Campus: San Juan Campus
-
-## Disclaimer
-
-MediGuide provides educational health information only. It does not provide medical diagnoses, prescribe medications, or replace consultation with qualified healthcare professionals.
