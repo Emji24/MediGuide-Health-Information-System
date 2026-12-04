@@ -1,1 +1,1001 @@
-﻿
+﻿concept_id,category,variant,english,tagalog,cebuano,review_status
+fever,General,1,fever,lagnat,hilanat,draft
+fever,General,2,persistent fever,patuloy na lagnat,padayon nga hilanat,draft
+fever,General,3,recurring fever,paulit ulit na lagnat,balik balik nga hilanat,draft
+fever,General,4,new fever,bagong lagnat,bag o nga hilanat,draft
+fever,General,5,mild fever,banayad na lagnat,gaan nga hilanat,draft
+fever,General,6,severe fever,matinding lagnat,grabe nga hilanat,draft
+fever,General,7,sudden fever,biglang lagnat,kalit nga hilanat,draft
+fever,General,8,occasional fever,paminsan minsang lagnat,usahay nga hilanat,draft
+fever,General,9,worsening fever,lumalalang lagnat,nagrabe nga hilanat,draft
+fever,General,10,ongoing fever,tuloy tuloy na lagnat,padayon nga hilanat,draft
+fatigue,General,1,fatigue,pagkapagod,kapoy,draft
+fatigue,General,2,persistent fatigue,patuloy na pagkapagod,padayon nga kapoy,draft
+fatigue,General,3,recurring fatigue,paulit ulit na pagkapagod,balik balik nga kapoy,draft
+fatigue,General,4,new fatigue,bagong pagkapagod,bag o nga kapoy,draft
+fatigue,General,5,mild fatigue,banayad na pagkapagod,gaan nga kapoy,draft
+fatigue,General,6,severe fatigue,matinding pagkapagod,grabe nga kapoy,draft
+fatigue,General,7,sudden fatigue,biglang pagkapagod,kalit nga kapoy,draft
+fatigue,General,8,occasional fatigue,paminsan minsang pagkapagod,usahay nga kapoy,draft
+fatigue,General,9,worsening fatigue,lumalalang pagkapagod,nagrabe nga kapoy,draft
+fatigue,General,10,ongoing fatigue,tuloy tuloy na pagkapagod,padayon nga kapoy,draft
+chills,General,1,chills,panginginig sa lamig,pangurog sa katugnaw,draft
+chills,General,2,persistent chills,patuloy na panginginig sa lamig,padayon nga pangurog sa katugnaw,draft
+chills,General,3,recurring chills,paulit ulit na panginginig sa lamig,balik balik nga pangurog sa katugnaw,draft
+chills,General,4,new chills,bagong panginginig sa lamig,bag o nga pangurog sa katugnaw,draft
+chills,General,5,mild chills,banayad na panginginig sa lamig,gaan nga pangurog sa katugnaw,draft
+chills,General,6,severe chills,matinding panginginig sa lamig,grabe nga pangurog sa katugnaw,draft
+chills,General,7,sudden chills,biglang panginginig sa lamig,kalit nga pangurog sa katugnaw,draft
+chills,General,8,occasional chills,paminsan minsang panginginig sa lamig,usahay nga pangurog sa katugnaw,draft
+chills,General,9,worsening chills,lumalalang panginginig sa lamig,nagrabe nga pangurog sa katugnaw,draft
+chills,General,10,ongoing chills,tuloy tuloy na panginginig sa lamig,padayon nga pangurog sa katugnaw,draft
+sweating,General,1,sweating,pagpapawis,pagpaningot,draft
+sweating,General,2,persistent sweating,patuloy na pagpapawis,padayon nga pagpaningot,draft
+sweating,General,3,recurring sweating,paulit ulit na pagpapawis,balik balik nga pagpaningot,draft
+sweating,General,4,new sweating,bagong pagpapawis,bag o nga pagpaningot,draft
+sweating,General,5,mild sweating,banayad na pagpapawis,gaan nga pagpaningot,draft
+sweating,General,6,severe sweating,matinding pagpapawis,grabe nga pagpaningot,draft
+sweating,General,7,sudden sweating,biglang pagpapawis,kalit nga pagpaningot,draft
+sweating,General,8,occasional sweating,paminsan minsang pagpapawis,usahay nga pagpaningot,draft
+sweating,General,9,worsening sweating,lumalalang pagpapawis,nagrabe nga pagpaningot,draft
+sweating,General,10,ongoing sweating,tuloy tuloy na pagpapawis,padayon nga pagpaningot,draft
+night_sweats,General,1,night sweats,pagpapawis sa gabi,pagpaningot sa gabii,draft
+night_sweats,General,2,persistent night sweats,patuloy na pagpapawis sa gabi,padayon nga pagpaningot sa gabii,draft
+night_sweats,General,3,recurring night sweats,paulit ulit na pagpapawis sa gabi,balik balik nga pagpaningot sa gabii,draft
+night_sweats,General,4,new night sweats,bagong pagpapawis sa gabi,bag o nga pagpaningot sa gabii,draft
+night_sweats,General,5,mild night sweats,banayad na pagpapawis sa gabi,gaan nga pagpaningot sa gabii,draft
+night_sweats,General,6,severe night sweats,matinding pagpapawis sa gabi,grabe nga pagpaningot sa gabii,draft
+night_sweats,General,7,sudden night sweats,biglang pagpapawis sa gabi,kalit nga pagpaningot sa gabii,draft
+night_sweats,General,8,occasional night sweats,paminsan minsang pagpapawis sa gabi,usahay nga pagpaningot sa gabii,draft
+night_sweats,General,9,worsening night sweats,lumalalang pagpapawis sa gabi,nagrabe nga pagpaningot sa gabii,draft
+night_sweats,General,10,ongoing night sweats,tuloy tuloy na pagpapawis sa gabi,padayon nga pagpaningot sa gabii,draft
+loss_of_appetite,General,1,loss of appetite,walang gana kumain,walay gana mokaon,draft
+loss_of_appetite,General,2,persistent loss of appetite,patuloy na walang gana kumain,padayon nga walay gana mokaon,draft
+loss_of_appetite,General,3,recurring loss of appetite,paulit ulit na walang gana kumain,balik balik nga walay gana mokaon,draft
+loss_of_appetite,General,4,new loss of appetite,bagong walang gana kumain,bag o nga walay gana mokaon,draft
+loss_of_appetite,General,5,mild loss of appetite,banayad na walang gana kumain,gaan nga walay gana mokaon,draft
+loss_of_appetite,General,6,severe loss of appetite,matinding walang gana kumain,grabe nga walay gana mokaon,draft
+loss_of_appetite,General,7,sudden loss of appetite,biglang walang gana kumain,kalit nga walay gana mokaon,draft
+loss_of_appetite,General,8,occasional loss of appetite,paminsan minsang walang gana kumain,usahay nga walay gana mokaon,draft
+loss_of_appetite,General,9,worsening loss of appetite,lumalalang walang gana kumain,nagrabe nga walay gana mokaon,draft
+loss_of_appetite,General,10,ongoing loss of appetite,tuloy tuloy na walang gana kumain,padayon nga walay gana mokaon,draft
+thirst,General,1,thirst,pagkauhaw,kauhaw,draft
+thirst,General,2,persistent thirst,patuloy na pagkauhaw,padayon nga kauhaw,draft
+thirst,General,3,recurring thirst,paulit ulit na pagkauhaw,balik balik nga kauhaw,draft
+thirst,General,4,new thirst,bagong pagkauhaw,bag o nga kauhaw,draft
+thirst,General,5,mild thirst,banayad na pagkauhaw,gaan nga kauhaw,draft
+thirst,General,6,severe thirst,matinding pagkauhaw,grabe nga kauhaw,draft
+thirst,General,7,sudden thirst,biglang pagkauhaw,kalit nga kauhaw,draft
+thirst,General,8,occasional thirst,paminsan minsang pagkauhaw,usahay nga kauhaw,draft
+thirst,General,9,worsening thirst,lumalalang pagkauhaw,nagrabe nga kauhaw,draft
+thirst,General,10,ongoing thirst,tuloy tuloy na pagkauhaw,padayon nga kauhaw,draft
+weakness,General,1,weakness,panghihina,pagkaluya,draft
+weakness,General,2,persistent weakness,patuloy na panghihina,padayon nga pagkaluya,draft
+weakness,General,3,recurring weakness,paulit ulit na panghihina,balik balik nga pagkaluya,draft
+weakness,General,4,new weakness,bagong panghihina,bag o nga pagkaluya,draft
+weakness,General,5,mild weakness,banayad na panghihina,gaan nga pagkaluya,draft
+weakness,General,6,severe weakness,matinding panghihina,grabe nga pagkaluya,draft
+weakness,General,7,sudden weakness,biglang panghihina,kalit nga pagkaluya,draft
+weakness,General,8,occasional weakness,paminsan minsang panghihina,usahay nga pagkaluya,draft
+weakness,General,9,worsening weakness,lumalalang panghihina,nagrabe nga pagkaluya,draft
+weakness,General,10,ongoing weakness,tuloy tuloy na panghihina,padayon nga pagkaluya,draft
+weight_loss,General,1,weight loss,pagbaba ng timbang,pagkunhod sa timbang,draft
+weight_loss,General,2,persistent weight loss,patuloy na pagbaba ng timbang,padayon nga pagkunhod sa timbang,draft
+weight_loss,General,3,recurring weight loss,paulit ulit na pagbaba ng timbang,balik balik nga pagkunhod sa timbang,draft
+weight_loss,General,4,new weight loss,bagong pagbaba ng timbang,bag o nga pagkunhod sa timbang,draft
+weight_loss,General,5,mild weight loss,banayad na pagbaba ng timbang,gaan nga pagkunhod sa timbang,draft
+weight_loss,General,6,severe weight loss,matinding pagbaba ng timbang,grabe nga pagkunhod sa timbang,draft
+weight_loss,General,7,sudden weight loss,biglang pagbaba ng timbang,kalit nga pagkunhod sa timbang,draft
+weight_loss,General,8,occasional weight loss,paminsan minsang pagbaba ng timbang,usahay nga pagkunhod sa timbang,draft
+weight_loss,General,9,worsening weight loss,lumalalang pagbaba ng timbang,nagrabe nga pagkunhod sa timbang,draft
+weight_loss,General,10,ongoing weight loss,tuloy tuloy na pagbaba ng timbang,padayon nga pagkunhod sa timbang,draft
+weight_gain,General,1,weight gain,pagtaas ng timbang,pagdugang sa timbang,draft
+weight_gain,General,2,persistent weight gain,patuloy na pagtaas ng timbang,padayon nga pagdugang sa timbang,draft
+weight_gain,General,3,recurring weight gain,paulit ulit na pagtaas ng timbang,balik balik nga pagdugang sa timbang,draft
+weight_gain,General,4,new weight gain,bagong pagtaas ng timbang,bag o nga pagdugang sa timbang,draft
+weight_gain,General,5,mild weight gain,banayad na pagtaas ng timbang,gaan nga pagdugang sa timbang,draft
+weight_gain,General,6,severe weight gain,matinding pagtaas ng timbang,grabe nga pagdugang sa timbang,draft
+weight_gain,General,7,sudden weight gain,biglang pagtaas ng timbang,kalit nga pagdugang sa timbang,draft
+weight_gain,General,8,occasional weight gain,paminsan minsang pagtaas ng timbang,usahay nga pagdugang sa timbang,draft
+weight_gain,General,9,worsening weight gain,lumalalang pagtaas ng timbang,nagrabe nga pagdugang sa timbang,draft
+weight_gain,General,10,ongoing weight gain,tuloy tuloy na pagtaas ng timbang,padayon nga pagdugang sa timbang,draft
+headache,Head,1,headache,sakit ng ulo,sakit sa ulo,draft
+headache,Head,2,persistent headache,patuloy na sakit ng ulo,padayon nga sakit sa ulo,draft
+headache,Head,3,recurring headache,paulit ulit na sakit ng ulo,balik balik nga sakit sa ulo,draft
+headache,Head,4,new headache,bagong sakit ng ulo,bag o nga sakit sa ulo,draft
+headache,Head,5,mild headache,banayad na sakit ng ulo,gaan nga sakit sa ulo,draft
+headache,Head,6,severe headache,matinding sakit ng ulo,grabe nga sakit sa ulo,draft
+headache,Head,7,sudden headache,biglang sakit ng ulo,kalit nga sakit sa ulo,draft
+headache,Head,8,occasional headache,paminsan minsang sakit ng ulo,usahay nga sakit sa ulo,draft
+headache,Head,9,worsening headache,lumalalang sakit ng ulo,nagrabe nga sakit sa ulo,draft
+headache,Head,10,ongoing headache,tuloy tuloy na sakit ng ulo,padayon nga sakit sa ulo,draft
+dizziness,Head,1,dizziness,pagkahilo,pagkalipong,draft
+dizziness,Head,2,persistent dizziness,patuloy na pagkahilo,padayon nga pagkalipong,draft
+dizziness,Head,3,recurring dizziness,paulit ulit na pagkahilo,balik balik nga pagkalipong,draft
+dizziness,Head,4,new dizziness,bagong pagkahilo,bag o nga pagkalipong,draft
+dizziness,Head,5,mild dizziness,banayad na pagkahilo,gaan nga pagkalipong,draft
+dizziness,Head,6,severe dizziness,matinding pagkahilo,grabe nga pagkalipong,draft
+dizziness,Head,7,sudden dizziness,biglang pagkahilo,kalit nga pagkalipong,draft
+dizziness,Head,8,occasional dizziness,paminsan minsang pagkahilo,usahay nga pagkalipong,draft
+dizziness,Head,9,worsening dizziness,lumalalang pagkahilo,nagrabe nga pagkalipong,draft
+dizziness,Head,10,ongoing dizziness,tuloy tuloy na pagkahilo,padayon nga pagkalipong,draft
+vertigo,Head,1,vertigo,umiikot ang paligid,nagtuyok ang palibot,draft
+vertigo,Head,2,persistent vertigo,patuloy na umiikot ang paligid,padayon nga nagtuyok ang palibot,draft
+vertigo,Head,3,recurring vertigo,paulit ulit na umiikot ang paligid,balik balik nga nagtuyok ang palibot,draft
+vertigo,Head,4,new vertigo,bagong umiikot ang paligid,bag o nga nagtuyok ang palibot,draft
+vertigo,Head,5,mild vertigo,banayad na umiikot ang paligid,gaan nga nagtuyok ang palibot,draft
+vertigo,Head,6,severe vertigo,matinding umiikot ang paligid,grabe nga nagtuyok ang palibot,draft
+vertigo,Head,7,sudden vertigo,biglang umiikot ang paligid,kalit nga nagtuyok ang palibot,draft
+vertigo,Head,8,occasional vertigo,paminsan minsang umiikot ang paligid,usahay nga nagtuyok ang palibot,draft
+vertigo,Head,9,worsening vertigo,lumalalang umiikot ang paligid,nagrabe nga nagtuyok ang palibot,draft
+vertigo,Head,10,ongoing vertigo,tuloy tuloy na umiikot ang paligid,padayon nga nagtuyok ang palibot,draft
+tremor,Head,1,tremor,panginginig,pangurog,draft
+tremor,Head,2,persistent tremor,patuloy na panginginig,padayon nga pangurog,draft
+tremor,Head,3,recurring tremor,paulit ulit na panginginig,balik balik nga pangurog,draft
+tremor,Head,4,new tremor,bagong panginginig,bag o nga pangurog,draft
+tremor,Head,5,mild tremor,banayad na panginginig,gaan nga pangurog,draft
+tremor,Head,6,severe tremor,matinding panginginig,grabe nga pangurog,draft
+tremor,Head,7,sudden tremor,biglang panginginig,kalit nga pangurog,draft
+tremor,Head,8,occasional tremor,paminsan minsang panginginig,usahay nga pangurog,draft
+tremor,Head,9,worsening tremor,lumalalang panginginig,nagrabe nga pangurog,draft
+tremor,Head,10,ongoing tremor,tuloy tuloy na panginginig,padayon nga pangurog,draft
+numbness,Head,1,numbness,pamamanhid,pamamanhod,draft
+numbness,Head,2,persistent numbness,patuloy na pamamanhid,padayon nga pamamanhod,draft
+numbness,Head,3,recurring numbness,paulit ulit na pamamanhid,balik balik nga pamamanhod,draft
+numbness,Head,4,new numbness,bagong pamamanhid,bag o nga pamamanhod,draft
+numbness,Head,5,mild numbness,banayad na pamamanhid,gaan nga pamamanhod,draft
+numbness,Head,6,severe numbness,matinding pamamanhid,grabe nga pamamanhod,draft
+numbness,Head,7,sudden numbness,biglang pamamanhid,kalit nga pamamanhod,draft
+numbness,Head,8,occasional numbness,paminsan minsang pamamanhid,usahay nga pamamanhod,draft
+numbness,Head,9,worsening numbness,lumalalang pamamanhid,nagrabe nga pamamanhod,draft
+numbness,Head,10,ongoing numbness,tuloy tuloy na pamamanhid,padayon nga pamamanhod,draft
+tingling,Head,1,tingling,tusok tusok,murag gitusok tusok,draft
+tingling,Head,2,persistent tingling,patuloy na tusok tusok,padayon nga murag gitusok tusok,draft
+tingling,Head,3,recurring tingling,paulit ulit na tusok tusok,balik balik nga murag gitusok tusok,draft
+tingling,Head,4,new tingling,bagong tusok tusok,bag o nga murag gitusok tusok,draft
+tingling,Head,5,mild tingling,banayad na tusok tusok,gaan nga murag gitusok tusok,draft
+tingling,Head,6,severe tingling,matinding tusok tusok,grabe nga murag gitusok tusok,draft
+tingling,Head,7,sudden tingling,biglang tusok tusok,kalit nga murag gitusok tusok,draft
+tingling,Head,8,occasional tingling,paminsan minsang tusok tusok,usahay nga murag gitusok tusok,draft
+tingling,Head,9,worsening tingling,lumalalang tusok tusok,nagrabe nga murag gitusok tusok,draft
+tingling,Head,10,ongoing tingling,tuloy tuloy na tusok tusok,padayon nga murag gitusok tusok,draft
+memory_problems,Head,1,memory problems,problema sa memorya,problema sa panumduman,draft
+memory_problems,Head,2,persistent memory problems,patuloy na problema sa memorya,padayon nga problema sa panumduman,draft
+memory_problems,Head,3,recurring memory problems,paulit ulit na problema sa memorya,balik balik nga problema sa panumduman,draft
+memory_problems,Head,4,new memory problems,bagong problema sa memorya,bag o nga problema sa panumduman,draft
+memory_problems,Head,5,mild memory problems,banayad na problema sa memorya,gaan nga problema sa panumduman,draft
+memory_problems,Head,6,severe memory problems,matinding problema sa memorya,grabe nga problema sa panumduman,draft
+memory_problems,Head,7,sudden memory problems,biglang problema sa memorya,kalit nga problema sa panumduman,draft
+memory_problems,Head,8,occasional memory problems,paminsan minsang problema sa memorya,usahay nga problema sa panumduman,draft
+memory_problems,Head,9,worsening memory problems,lumalalang problema sa memorya,nagrabe nga problema sa panumduman,draft
+memory_problems,Head,10,ongoing memory problems,tuloy tuloy na problema sa memorya,padayon nga problema sa panumduman,draft
+confusion,Head,1,confusion,pagkalito,kalibog,draft
+confusion,Head,2,persistent confusion,patuloy na pagkalito,padayon nga kalibog,draft
+confusion,Head,3,recurring confusion,paulit ulit na pagkalito,balik balik nga kalibog,draft
+confusion,Head,4,new confusion,bagong pagkalito,bag o nga kalibog,draft
+confusion,Head,5,mild confusion,banayad na pagkalito,gaan nga kalibog,draft
+confusion,Head,6,severe confusion,matinding pagkalito,grabe nga kalibog,draft
+confusion,Head,7,sudden confusion,biglang pagkalito,kalit nga kalibog,draft
+confusion,Head,8,occasional confusion,paminsan minsang pagkalito,usahay nga kalibog,draft
+confusion,Head,9,worsening confusion,lumalalang pagkalito,nagrabe nga kalibog,draft
+confusion,Head,10,ongoing confusion,tuloy tuloy na pagkalito,padayon nga kalibog,draft
+sleepiness,Head,1,sleepiness,antok,duka,draft
+sleepiness,Head,2,persistent sleepiness,patuloy na antok,padayon nga duka,draft
+sleepiness,Head,3,recurring sleepiness,paulit ulit na antok,balik balik nga duka,draft
+sleepiness,Head,4,new sleepiness,bagong antok,bag o nga duka,draft
+sleepiness,Head,5,mild sleepiness,banayad na antok,gaan nga duka,draft
+sleepiness,Head,6,severe sleepiness,matinding antok,grabe nga duka,draft
+sleepiness,Head,7,sudden sleepiness,biglang antok,kalit nga duka,draft
+sleepiness,Head,8,occasional sleepiness,paminsan minsang antok,usahay nga duka,draft
+sleepiness,Head,9,worsening sleepiness,lumalalang antok,nagrabe nga duka,draft
+sleepiness,Head,10,ongoing sleepiness,tuloy tuloy na antok,padayon nga duka,draft
+insomnia,Head,1,insomnia,hirap matulog,lisod matulog,draft
+insomnia,Head,2,persistent insomnia,patuloy na hirap matulog,padayon nga lisod matulog,draft
+insomnia,Head,3,recurring insomnia,paulit ulit na hirap matulog,balik balik nga lisod matulog,draft
+insomnia,Head,4,new insomnia,bagong hirap matulog,bag o nga lisod matulog,draft
+insomnia,Head,5,mild insomnia,banayad na hirap matulog,gaan nga lisod matulog,draft
+insomnia,Head,6,severe insomnia,matinding hirap matulog,grabe nga lisod matulog,draft
+insomnia,Head,7,sudden insomnia,biglang hirap matulog,kalit nga lisod matulog,draft
+insomnia,Head,8,occasional insomnia,paminsan minsang hirap matulog,usahay nga lisod matulog,draft
+insomnia,Head,9,worsening insomnia,lumalalang hirap matulog,nagrabe nga lisod matulog,draft
+insomnia,Head,10,ongoing insomnia,tuloy tuloy na hirap matulog,padayon nga lisod matulog,draft
+blurred_vision,Eyes,1,blurred vision,malabong paningin,hanap nga panan aw,draft
+blurred_vision,Eyes,2,persistent blurred vision,patuloy na malabong paningin,padayon nga hanap nga panan aw,draft
+blurred_vision,Eyes,3,recurring blurred vision,paulit ulit na malabong paningin,balik balik nga hanap nga panan aw,draft
+blurred_vision,Eyes,4,new blurred vision,bagong malabong paningin,bag o nga hanap nga panan aw,draft
+blurred_vision,Eyes,5,mild blurred vision,banayad na malabong paningin,gaan nga hanap nga panan aw,draft
+blurred_vision,Eyes,6,severe blurred vision,matinding malabong paningin,grabe nga hanap nga panan aw,draft
+blurred_vision,Eyes,7,sudden blurred vision,biglang malabong paningin,kalit nga hanap nga panan aw,draft
+blurred_vision,Eyes,8,occasional blurred vision,paminsan minsang malabong paningin,usahay nga hanap nga panan aw,draft
+blurred_vision,Eyes,9,worsening blurred vision,lumalalang malabong paningin,nagrabe nga hanap nga panan aw,draft
+blurred_vision,Eyes,10,ongoing blurred vision,tuloy tuloy na malabong paningin,padayon nga hanap nga panan aw,draft
+double_vision,Eyes,1,double vision,dobleng paningin,doble nga panan aw,draft
+double_vision,Eyes,2,persistent double vision,patuloy na dobleng paningin,padayon nga doble nga panan aw,draft
+double_vision,Eyes,3,recurring double vision,paulit ulit na dobleng paningin,balik balik nga doble nga panan aw,draft
+double_vision,Eyes,4,new double vision,bagong dobleng paningin,bag o nga doble nga panan aw,draft
+double_vision,Eyes,5,mild double vision,banayad na dobleng paningin,gaan nga doble nga panan aw,draft
+double_vision,Eyes,6,severe double vision,matinding dobleng paningin,grabe nga doble nga panan aw,draft
+double_vision,Eyes,7,sudden double vision,biglang dobleng paningin,kalit nga doble nga panan aw,draft
+double_vision,Eyes,8,occasional double vision,paminsan minsang dobleng paningin,usahay nga doble nga panan aw,draft
+double_vision,Eyes,9,worsening double vision,lumalalang dobleng paningin,nagrabe nga doble nga panan aw,draft
+double_vision,Eyes,10,ongoing double vision,tuloy tuloy na dobleng paningin,padayon nga doble nga panan aw,draft
+eye_pain,Eyes,1,eye pain,sakit ng mata,sakit sa mata,draft
+eye_pain,Eyes,2,persistent eye pain,patuloy na sakit ng mata,padayon nga sakit sa mata,draft
+eye_pain,Eyes,3,recurring eye pain,paulit ulit na sakit ng mata,balik balik nga sakit sa mata,draft
+eye_pain,Eyes,4,new eye pain,bagong sakit ng mata,bag o nga sakit sa mata,draft
+eye_pain,Eyes,5,mild eye pain,banayad na sakit ng mata,gaan nga sakit sa mata,draft
+eye_pain,Eyes,6,severe eye pain,matinding sakit ng mata,grabe nga sakit sa mata,draft
+eye_pain,Eyes,7,sudden eye pain,biglang sakit ng mata,kalit nga sakit sa mata,draft
+eye_pain,Eyes,8,occasional eye pain,paminsan minsang sakit ng mata,usahay nga sakit sa mata,draft
+eye_pain,Eyes,9,worsening eye pain,lumalalang sakit ng mata,nagrabe nga sakit sa mata,draft
+eye_pain,Eyes,10,ongoing eye pain,tuloy tuloy na sakit ng mata,padayon nga sakit sa mata,draft
+itchy_eyes,Eyes,1,itchy eyes,makating mata,katol nga mata,draft
+itchy_eyes,Eyes,2,persistent itchy eyes,patuloy na makating mata,padayon nga katol nga mata,draft
+itchy_eyes,Eyes,3,recurring itchy eyes,paulit ulit na makating mata,balik balik nga katol nga mata,draft
+itchy_eyes,Eyes,4,new itchy eyes,bagong makating mata,bag o nga katol nga mata,draft
+itchy_eyes,Eyes,5,mild itchy eyes,banayad na makating mata,gaan nga katol nga mata,draft
+itchy_eyes,Eyes,6,severe itchy eyes,matinding makating mata,grabe nga katol nga mata,draft
+itchy_eyes,Eyes,7,sudden itchy eyes,biglang makating mata,kalit nga katol nga mata,draft
+itchy_eyes,Eyes,8,occasional itchy eyes,paminsan minsang makating mata,usahay nga katol nga mata,draft
+itchy_eyes,Eyes,9,worsening itchy eyes,lumalalang makating mata,nagrabe nga katol nga mata,draft
+itchy_eyes,Eyes,10,ongoing itchy eyes,tuloy tuloy na makating mata,padayon nga katol nga mata,draft
+watery_eyes,Eyes,1,watery eyes,pagluluha,pagluha,draft
+watery_eyes,Eyes,2,persistent watery eyes,patuloy na pagluluha,padayon nga pagluha,draft
+watery_eyes,Eyes,3,recurring watery eyes,paulit ulit na pagluluha,balik balik nga pagluha,draft
+watery_eyes,Eyes,4,new watery eyes,bagong pagluluha,bag o nga pagluha,draft
+watery_eyes,Eyes,5,mild watery eyes,banayad na pagluluha,gaan nga pagluha,draft
+watery_eyes,Eyes,6,severe watery eyes,matinding pagluluha,grabe nga pagluha,draft
+watery_eyes,Eyes,7,sudden watery eyes,biglang pagluluha,kalit nga pagluha,draft
+watery_eyes,Eyes,8,occasional watery eyes,paminsan minsang pagluluha,usahay nga pagluha,draft
+watery_eyes,Eyes,9,worsening watery eyes,lumalalang pagluluha,nagrabe nga pagluha,draft
+watery_eyes,Eyes,10,ongoing watery eyes,tuloy tuloy na pagluluha,padayon nga pagluha,draft
+red_eyes,Eyes,1,red eyes,namumulang mata,pula nga mata,draft
+red_eyes,Eyes,2,persistent red eyes,patuloy na namumulang mata,padayon nga pula nga mata,draft
+red_eyes,Eyes,3,recurring red eyes,paulit ulit na namumulang mata,balik balik nga pula nga mata,draft
+red_eyes,Eyes,4,new red eyes,bagong namumulang mata,bag o nga pula nga mata,draft
+red_eyes,Eyes,5,mild red eyes,banayad na namumulang mata,gaan nga pula nga mata,draft
+red_eyes,Eyes,6,severe red eyes,matinding namumulang mata,grabe nga pula nga mata,draft
+red_eyes,Eyes,7,sudden red eyes,biglang namumulang mata,kalit nga pula nga mata,draft
+red_eyes,Eyes,8,occasional red eyes,paminsan minsang namumulang mata,usahay nga pula nga mata,draft
+red_eyes,Eyes,9,worsening red eyes,lumalalang namumulang mata,nagrabe nga pula nga mata,draft
+red_eyes,Eyes,10,ongoing red eyes,tuloy tuloy na namumulang mata,padayon nga pula nga mata,draft
+dry_eyes,Eyes,1,dry eyes,tuyong mata,uga nga mata,draft
+dry_eyes,Eyes,2,persistent dry eyes,patuloy na tuyong mata,padayon nga uga nga mata,draft
+dry_eyes,Eyes,3,recurring dry eyes,paulit ulit na tuyong mata,balik balik nga uga nga mata,draft
+dry_eyes,Eyes,4,new dry eyes,bagong tuyong mata,bag o nga uga nga mata,draft
+dry_eyes,Eyes,5,mild dry eyes,banayad na tuyong mata,gaan nga uga nga mata,draft
+dry_eyes,Eyes,6,severe dry eyes,matinding tuyong mata,grabe nga uga nga mata,draft
+dry_eyes,Eyes,7,sudden dry eyes,biglang tuyong mata,kalit nga uga nga mata,draft
+dry_eyes,Eyes,8,occasional dry eyes,paminsan minsang tuyong mata,usahay nga uga nga mata,draft
+dry_eyes,Eyes,9,worsening dry eyes,lumalalang tuyong mata,nagrabe nga uga nga mata,draft
+dry_eyes,Eyes,10,ongoing dry eyes,tuloy tuloy na tuyong mata,padayon nga uga nga mata,draft
+light_sensitivity,Eyes,1,light sensitivity,sensitibo sa liwanag,sensitibo sa kahayag,draft
+light_sensitivity,Eyes,2,persistent light sensitivity,patuloy na sensitibo sa liwanag,padayon nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,3,recurring light sensitivity,paulit ulit na sensitibo sa liwanag,balik balik nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,4,new light sensitivity,bagong sensitibo sa liwanag,bag o nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,5,mild light sensitivity,banayad na sensitibo sa liwanag,gaan nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,6,severe light sensitivity,matinding sensitibo sa liwanag,grabe nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,7,sudden light sensitivity,biglang sensitibo sa liwanag,kalit nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,8,occasional light sensitivity,paminsan minsang sensitibo sa liwanag,usahay nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,9,worsening light sensitivity,lumalalang sensitibo sa liwanag,nagrabe nga sensitibo sa kahayag,draft
+light_sensitivity,Eyes,10,ongoing light sensitivity,tuloy tuloy na sensitibo sa liwanag,padayon nga sensitibo sa kahayag,draft
+ear_pain,ENT,1,ear pain,sakit ng tainga,sakit sa dunggan,draft
+ear_pain,ENT,2,persistent ear pain,patuloy na sakit ng tainga,padayon nga sakit sa dunggan,draft
+ear_pain,ENT,3,recurring ear pain,paulit ulit na sakit ng tainga,balik balik nga sakit sa dunggan,draft
+ear_pain,ENT,4,new ear pain,bagong sakit ng tainga,bag o nga sakit sa dunggan,draft
+ear_pain,ENT,5,mild ear pain,banayad na sakit ng tainga,gaan nga sakit sa dunggan,draft
+ear_pain,ENT,6,severe ear pain,matinding sakit ng tainga,grabe nga sakit sa dunggan,draft
+ear_pain,ENT,7,sudden ear pain,biglang sakit ng tainga,kalit nga sakit sa dunggan,draft
+ear_pain,ENT,8,occasional ear pain,paminsan minsang sakit ng tainga,usahay nga sakit sa dunggan,draft
+ear_pain,ENT,9,worsening ear pain,lumalalang sakit ng tainga,nagrabe nga sakit sa dunggan,draft
+ear_pain,ENT,10,ongoing ear pain,tuloy tuloy na sakit ng tainga,padayon nga sakit sa dunggan,draft
+ringing_in_ears,ENT,1,ringing in ears,ugong sa tainga,tingog sa dunggan,draft
+ringing_in_ears,ENT,2,persistent ringing in ears,patuloy na ugong sa tainga,padayon nga tingog sa dunggan,draft
+ringing_in_ears,ENT,3,recurring ringing in ears,paulit ulit na ugong sa tainga,balik balik nga tingog sa dunggan,draft
+ringing_in_ears,ENT,4,new ringing in ears,bagong ugong sa tainga,bag o nga tingog sa dunggan,draft
+ringing_in_ears,ENT,5,mild ringing in ears,banayad na ugong sa tainga,gaan nga tingog sa dunggan,draft
+ringing_in_ears,ENT,6,severe ringing in ears,matinding ugong sa tainga,grabe nga tingog sa dunggan,draft
+ringing_in_ears,ENT,7,sudden ringing in ears,biglang ugong sa tainga,kalit nga tingog sa dunggan,draft
+ringing_in_ears,ENT,8,occasional ringing in ears,paminsan minsang ugong sa tainga,usahay nga tingog sa dunggan,draft
+ringing_in_ears,ENT,9,worsening ringing in ears,lumalalang ugong sa tainga,nagrabe nga tingog sa dunggan,draft
+ringing_in_ears,ENT,10,ongoing ringing in ears,tuloy tuloy na ugong sa tainga,padayon nga tingog sa dunggan,draft
+hearing_loss,ENT,1,hearing loss,pagbaba ng pandinig,pagkunhod sa pandungog,draft
+hearing_loss,ENT,2,persistent hearing loss,patuloy na pagbaba ng pandinig,padayon nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,3,recurring hearing loss,paulit ulit na pagbaba ng pandinig,balik balik nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,4,new hearing loss,bagong pagbaba ng pandinig,bag o nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,5,mild hearing loss,banayad na pagbaba ng pandinig,gaan nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,6,severe hearing loss,matinding pagbaba ng pandinig,grabe nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,7,sudden hearing loss,biglang pagbaba ng pandinig,kalit nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,8,occasional hearing loss,paminsan minsang pagbaba ng pandinig,usahay nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,9,worsening hearing loss,lumalalang pagbaba ng pandinig,nagrabe nga pagkunhod sa pandungog,draft
+hearing_loss,ENT,10,ongoing hearing loss,tuloy tuloy na pagbaba ng pandinig,padayon nga pagkunhod sa pandungog,draft
+ear_discharge,ENT,1,ear discharge,likido mula sa tainga,likido gikan sa dunggan,draft
+ear_discharge,ENT,2,persistent ear discharge,patuloy na likido mula sa tainga,padayon nga likido gikan sa dunggan,draft
+ear_discharge,ENT,3,recurring ear discharge,paulit ulit na likido mula sa tainga,balik balik nga likido gikan sa dunggan,draft
+ear_discharge,ENT,4,new ear discharge,bagong likido mula sa tainga,bag o nga likido gikan sa dunggan,draft
+ear_discharge,ENT,5,mild ear discharge,banayad na likido mula sa tainga,gaan nga likido gikan sa dunggan,draft
+ear_discharge,ENT,6,severe ear discharge,matinding likido mula sa tainga,grabe nga likido gikan sa dunggan,draft
+ear_discharge,ENT,7,sudden ear discharge,biglang likido mula sa tainga,kalit nga likido gikan sa dunggan,draft
+ear_discharge,ENT,8,occasional ear discharge,paminsan minsang likido mula sa tainga,usahay nga likido gikan sa dunggan,draft
+ear_discharge,ENT,9,worsening ear discharge,lumalalang likido mula sa tainga,nagrabe nga likido gikan sa dunggan,draft
+ear_discharge,ENT,10,ongoing ear discharge,tuloy tuloy na likido mula sa tainga,padayon nga likido gikan sa dunggan,draft
+runny_nose,ENT,1,runny nose,sipon,sip on,draft
+runny_nose,ENT,2,persistent runny nose,patuloy na sipon,padayon nga sip on,draft
+runny_nose,ENT,3,recurring runny nose,paulit ulit na sipon,balik balik nga sip on,draft
+runny_nose,ENT,4,new runny nose,bagong sipon,bag o nga sip on,draft
+runny_nose,ENT,5,mild runny nose,banayad na sipon,gaan nga sip on,draft
+runny_nose,ENT,6,severe runny nose,matinding sipon,grabe nga sip on,draft
+runny_nose,ENT,7,sudden runny nose,biglang sipon,kalit nga sip on,draft
+runny_nose,ENT,8,occasional runny nose,paminsan minsang sipon,usahay nga sip on,draft
+runny_nose,ENT,9,worsening runny nose,lumalalang sipon,nagrabe nga sip on,draft
+runny_nose,ENT,10,ongoing runny nose,tuloy tuloy na sipon,padayon nga sip on,draft
+nasal_congestion,ENT,1,nasal congestion,baradong ilong,barado nga ilong,draft
+nasal_congestion,ENT,2,persistent nasal congestion,patuloy na baradong ilong,padayon nga barado nga ilong,draft
+nasal_congestion,ENT,3,recurring nasal congestion,paulit ulit na baradong ilong,balik balik nga barado nga ilong,draft
+nasal_congestion,ENT,4,new nasal congestion,bagong baradong ilong,bag o nga barado nga ilong,draft
+nasal_congestion,ENT,5,mild nasal congestion,banayad na baradong ilong,gaan nga barado nga ilong,draft
+nasal_congestion,ENT,6,severe nasal congestion,matinding baradong ilong,grabe nga barado nga ilong,draft
+nasal_congestion,ENT,7,sudden nasal congestion,biglang baradong ilong,kalit nga barado nga ilong,draft
+nasal_congestion,ENT,8,occasional nasal congestion,paminsan minsang baradong ilong,usahay nga barado nga ilong,draft
+nasal_congestion,ENT,9,worsening nasal congestion,lumalalang baradong ilong,nagrabe nga barado nga ilong,draft
+nasal_congestion,ENT,10,ongoing nasal congestion,tuloy tuloy na baradong ilong,padayon nga barado nga ilong,draft
+sneezing,ENT,1,sneezing,pagbahing,pagbahing,draft
+sneezing,ENT,2,persistent sneezing,patuloy na pagbahing,padayon nga pagbahing,draft
+sneezing,ENT,3,recurring sneezing,paulit ulit na pagbahing,balik balik nga pagbahing,draft
+sneezing,ENT,4,new sneezing,bagong pagbahing,bag o nga pagbahing,draft
+sneezing,ENT,5,mild sneezing,banayad na pagbahing,gaan nga pagbahing,draft
+sneezing,ENT,6,severe sneezing,matinding pagbahing,grabe nga pagbahing,draft
+sneezing,ENT,7,sudden sneezing,biglang pagbahing,kalit nga pagbahing,draft
+sneezing,ENT,8,occasional sneezing,paminsan minsang pagbahing,usahay nga pagbahing,draft
+sneezing,ENT,9,worsening sneezing,lumalalang pagbahing,nagrabe nga pagbahing,draft
+sneezing,ENT,10,ongoing sneezing,tuloy tuloy na pagbahing,padayon nga pagbahing,draft
+nosebleed,ENT,1,nosebleed,pagdurugo ng ilong,pagdugo sa ilong,draft
+nosebleed,ENT,2,persistent nosebleed,patuloy na pagdurugo ng ilong,padayon nga pagdugo sa ilong,draft
+nosebleed,ENT,3,recurring nosebleed,paulit ulit na pagdurugo ng ilong,balik balik nga pagdugo sa ilong,draft
+nosebleed,ENT,4,new nosebleed,bagong pagdurugo ng ilong,bag o nga pagdugo sa ilong,draft
+nosebleed,ENT,5,mild nosebleed,banayad na pagdurugo ng ilong,gaan nga pagdugo sa ilong,draft
+nosebleed,ENT,6,severe nosebleed,matinding pagdurugo ng ilong,grabe nga pagdugo sa ilong,draft
+nosebleed,ENT,7,sudden nosebleed,biglang pagdurugo ng ilong,kalit nga pagdugo sa ilong,draft
+nosebleed,ENT,8,occasional nosebleed,paminsan minsang pagdurugo ng ilong,usahay nga pagdugo sa ilong,draft
+nosebleed,ENT,9,worsening nosebleed,lumalalang pagdurugo ng ilong,nagrabe nga pagdugo sa ilong,draft
+nosebleed,ENT,10,ongoing nosebleed,tuloy tuloy na pagdurugo ng ilong,padayon nga pagdugo sa ilong,draft
+sore_throat,ENT,1,sore throat,sakit ng lalamunan,sakit sa tutunlan,draft
+sore_throat,ENT,2,persistent sore throat,patuloy na sakit ng lalamunan,padayon nga sakit sa tutunlan,draft
+sore_throat,ENT,3,recurring sore throat,paulit ulit na sakit ng lalamunan,balik balik nga sakit sa tutunlan,draft
+sore_throat,ENT,4,new sore throat,bagong sakit ng lalamunan,bag o nga sakit sa tutunlan,draft
+sore_throat,ENT,5,mild sore throat,banayad na sakit ng lalamunan,gaan nga sakit sa tutunlan,draft
+sore_throat,ENT,6,severe sore throat,matinding sakit ng lalamunan,grabe nga sakit sa tutunlan,draft
+sore_throat,ENT,7,sudden sore throat,biglang sakit ng lalamunan,kalit nga sakit sa tutunlan,draft
+sore_throat,ENT,8,occasional sore throat,paminsan minsang sakit ng lalamunan,usahay nga sakit sa tutunlan,draft
+sore_throat,ENT,9,worsening sore throat,lumalalang sakit ng lalamunan,nagrabe nga sakit sa tutunlan,draft
+sore_throat,ENT,10,ongoing sore throat,tuloy tuloy na sakit ng lalamunan,padayon nga sakit sa tutunlan,draft
+hoarseness,ENT,1,hoarseness,pamamaos,pagkapaos,draft
+hoarseness,ENT,2,persistent hoarseness,patuloy na pamamaos,padayon nga pagkapaos,draft
+hoarseness,ENT,3,recurring hoarseness,paulit ulit na pamamaos,balik balik nga pagkapaos,draft
+hoarseness,ENT,4,new hoarseness,bagong pamamaos,bag o nga pagkapaos,draft
+hoarseness,ENT,5,mild hoarseness,banayad na pamamaos,gaan nga pagkapaos,draft
+hoarseness,ENT,6,severe hoarseness,matinding pamamaos,grabe nga pagkapaos,draft
+hoarseness,ENT,7,sudden hoarseness,biglang pamamaos,kalit nga pagkapaos,draft
+hoarseness,ENT,8,occasional hoarseness,paminsan minsang pamamaos,usahay nga pagkapaos,draft
+hoarseness,ENT,9,worsening hoarseness,lumalalang pamamaos,nagrabe nga pagkapaos,draft
+hoarseness,ENT,10,ongoing hoarseness,tuloy tuloy na pamamaos,padayon nga pagkapaos,draft
+loss_of_smell,ENT,1,loss of smell,pagkawala ng pang amoy,pagkawala sa panimaho,draft
+loss_of_smell,ENT,2,persistent loss of smell,patuloy na pagkawala ng pang amoy,padayon nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,3,recurring loss of smell,paulit ulit na pagkawala ng pang amoy,balik balik nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,4,new loss of smell,bagong pagkawala ng pang amoy,bag o nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,5,mild loss of smell,banayad na pagkawala ng pang amoy,gaan nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,6,severe loss of smell,matinding pagkawala ng pang amoy,grabe nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,7,sudden loss of smell,biglang pagkawala ng pang amoy,kalit nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,8,occasional loss of smell,paminsan minsang pagkawala ng pang amoy,usahay nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,9,worsening loss of smell,lumalalang pagkawala ng pang amoy,nagrabe nga pagkawala sa panimaho,draft
+loss_of_smell,ENT,10,ongoing loss of smell,tuloy tuloy na pagkawala ng pang amoy,padayon nga pagkawala sa panimaho,draft
+loss_of_taste,ENT,1,loss of taste,pagkawala ng panlasa,pagkawala sa panlasa,draft
+loss_of_taste,ENT,2,persistent loss of taste,patuloy na pagkawala ng panlasa,padayon nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,3,recurring loss of taste,paulit ulit na pagkawala ng panlasa,balik balik nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,4,new loss of taste,bagong pagkawala ng panlasa,bag o nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,5,mild loss of taste,banayad na pagkawala ng panlasa,gaan nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,6,severe loss of taste,matinding pagkawala ng panlasa,grabe nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,7,sudden loss of taste,biglang pagkawala ng panlasa,kalit nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,8,occasional loss of taste,paminsan minsang pagkawala ng panlasa,usahay nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,9,worsening loss of taste,lumalalang pagkawala ng panlasa,nagrabe nga pagkawala sa panlasa,draft
+loss_of_taste,ENT,10,ongoing loss of taste,tuloy tuloy na pagkawala ng panlasa,padayon nga pagkawala sa panlasa,draft
+cough,Respiratory,1,cough,ubo,ubo,draft
+cough,Respiratory,2,persistent cough,patuloy na ubo,padayon nga ubo,draft
+cough,Respiratory,3,recurring cough,paulit ulit na ubo,balik balik nga ubo,draft
+cough,Respiratory,4,new cough,bagong ubo,bag o nga ubo,draft
+cough,Respiratory,5,mild cough,banayad na ubo,gaan nga ubo,draft
+cough,Respiratory,6,severe cough,matinding ubo,grabe nga ubo,draft
+cough,Respiratory,7,sudden cough,biglang ubo,kalit nga ubo,draft
+cough,Respiratory,8,occasional cough,paminsan minsang ubo,usahay nga ubo,draft
+cough,Respiratory,9,worsening cough,lumalalang ubo,nagrabe nga ubo,draft
+cough,Respiratory,10,ongoing cough,tuloy tuloy na ubo,padayon nga ubo,draft
+dry_cough,Respiratory,1,dry cough,tuyong ubo,uga nga ubo,draft
+dry_cough,Respiratory,2,persistent dry cough,patuloy na tuyong ubo,padayon nga uga nga ubo,draft
+dry_cough,Respiratory,3,recurring dry cough,paulit ulit na tuyong ubo,balik balik nga uga nga ubo,draft
+dry_cough,Respiratory,4,new dry cough,bagong tuyong ubo,bag o nga uga nga ubo,draft
+dry_cough,Respiratory,5,mild dry cough,banayad na tuyong ubo,gaan nga uga nga ubo,draft
+dry_cough,Respiratory,6,severe dry cough,matinding tuyong ubo,grabe nga uga nga ubo,draft
+dry_cough,Respiratory,7,sudden dry cough,biglang tuyong ubo,kalit nga uga nga ubo,draft
+dry_cough,Respiratory,8,occasional dry cough,paminsan minsang tuyong ubo,usahay nga uga nga ubo,draft
+dry_cough,Respiratory,9,worsening dry cough,lumalalang tuyong ubo,nagrabe nga uga nga ubo,draft
+dry_cough,Respiratory,10,ongoing dry cough,tuloy tuloy na tuyong ubo,padayon nga uga nga ubo,draft
+productive_cough,Respiratory,1,productive cough,ubong may plema,ubo nga naay plema,draft
+productive_cough,Respiratory,2,persistent productive cough,patuloy na ubong may plema,padayon nga ubo nga naay plema,draft
+productive_cough,Respiratory,3,recurring productive cough,paulit ulit na ubong may plema,balik balik nga ubo nga naay plema,draft
+productive_cough,Respiratory,4,new productive cough,bagong ubong may plema,bag o nga ubo nga naay plema,draft
+productive_cough,Respiratory,5,mild productive cough,banayad na ubong may plema,gaan nga ubo nga naay plema,draft
+productive_cough,Respiratory,6,severe productive cough,matinding ubong may plema,grabe nga ubo nga naay plema,draft
+productive_cough,Respiratory,7,sudden productive cough,biglang ubong may plema,kalit nga ubo nga naay plema,draft
+productive_cough,Respiratory,8,occasional productive cough,paminsan minsang ubong may plema,usahay nga ubo nga naay plema,draft
+productive_cough,Respiratory,9,worsening productive cough,lumalalang ubong may plema,nagrabe nga ubo nga naay plema,draft
+productive_cough,Respiratory,10,ongoing productive cough,tuloy tuloy na ubong may plema,padayon nga ubo nga naay plema,draft
+wheezing,Respiratory,1,wheezing,humuhuning paghinga,naghuni nga pagginhawa,draft
+wheezing,Respiratory,2,persistent wheezing,patuloy na humuhuning paghinga,padayon nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,3,recurring wheezing,paulit ulit na humuhuning paghinga,balik balik nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,4,new wheezing,bagong humuhuning paghinga,bag o nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,5,mild wheezing,banayad na humuhuning paghinga,gaan nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,6,severe wheezing,matinding humuhuning paghinga,grabe nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,7,sudden wheezing,biglang humuhuning paghinga,kalit nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,8,occasional wheezing,paminsan minsang humuhuning paghinga,usahay nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,9,worsening wheezing,lumalalang humuhuning paghinga,nagrabe nga naghuni nga pagginhawa,draft
+wheezing,Respiratory,10,ongoing wheezing,tuloy tuloy na humuhuning paghinga,padayon nga naghuni nga pagginhawa,draft
+difficulty_breathing,Respiratory,1,difficulty breathing,hirap huminga,lisod ginhawa,draft
+difficulty_breathing,Respiratory,2,persistent difficulty breathing,patuloy na hirap huminga,padayon nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,3,recurring difficulty breathing,paulit ulit na hirap huminga,balik balik nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,4,new difficulty breathing,bagong hirap huminga,bag o nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,5,mild difficulty breathing,banayad na hirap huminga,gaan nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,6,severe difficulty breathing,matinding hirap huminga,grabe nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,7,sudden difficulty breathing,biglang hirap huminga,kalit nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,8,occasional difficulty breathing,paminsan minsang hirap huminga,usahay nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,9,worsening difficulty breathing,lumalalang hirap huminga,nagrabe nga lisod ginhawa,draft
+difficulty_breathing,Respiratory,10,ongoing difficulty breathing,tuloy tuloy na hirap huminga,padayon nga lisod ginhawa,draft
+shortness_of_breath,Respiratory,1,shortness of breath,kinakapos ng hininga,gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,2,persistent shortness of breath,patuloy na kinakapos ng hininga,padayon nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,3,recurring shortness of breath,paulit ulit na kinakapos ng hininga,balik balik nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,4,new shortness of breath,bagong kinakapos ng hininga,bag o nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,5,mild shortness of breath,banayad na kinakapos ng hininga,gaan nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,6,severe shortness of breath,matinding kinakapos ng hininga,grabe nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,7,sudden shortness of breath,biglang kinakapos ng hininga,kalit nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,8,occasional shortness of breath,paminsan minsang kinakapos ng hininga,usahay nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,9,worsening shortness of breath,lumalalang kinakapos ng hininga,nagrabe nga gikulang sa ginhawa,draft
+shortness_of_breath,Respiratory,10,ongoing shortness of breath,tuloy tuloy na kinakapos ng hininga,padayon nga gikulang sa ginhawa,draft
+chest_pain,Cardiovascular,1,chest pain,sakit ng dibdib,sakit sa dughan,draft
+chest_pain,Cardiovascular,2,persistent chest pain,patuloy na sakit ng dibdib,padayon nga sakit sa dughan,draft
+chest_pain,Cardiovascular,3,recurring chest pain,paulit ulit na sakit ng dibdib,balik balik nga sakit sa dughan,draft
+chest_pain,Cardiovascular,4,new chest pain,bagong sakit ng dibdib,bag o nga sakit sa dughan,draft
+chest_pain,Cardiovascular,5,mild chest pain,banayad na sakit ng dibdib,gaan nga sakit sa dughan,draft
+chest_pain,Cardiovascular,6,severe chest pain,matinding sakit ng dibdib,grabe nga sakit sa dughan,draft
+chest_pain,Cardiovascular,7,sudden chest pain,biglang sakit ng dibdib,kalit nga sakit sa dughan,draft
+chest_pain,Cardiovascular,8,occasional chest pain,paminsan minsang sakit ng dibdib,usahay nga sakit sa dughan,draft
+chest_pain,Cardiovascular,9,worsening chest pain,lumalalang sakit ng dibdib,nagrabe nga sakit sa dughan,draft
+chest_pain,Cardiovascular,10,ongoing chest pain,tuloy tuloy na sakit ng dibdib,padayon nga sakit sa dughan,draft
+palpitations,Cardiovascular,1,palpitations,malakas na tibok ng puso,kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,2,persistent palpitations,patuloy na malakas na tibok ng puso,padayon nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,3,recurring palpitations,paulit ulit na malakas na tibok ng puso,balik balik nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,4,new palpitations,bagong malakas na tibok ng puso,bag o nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,5,mild palpitations,banayad na malakas na tibok ng puso,gaan nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,6,severe palpitations,matinding malakas na tibok ng puso,grabe nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,7,sudden palpitations,biglang malakas na tibok ng puso,kalit nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,8,occasional palpitations,paminsan minsang malakas na tibok ng puso,usahay nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,9,worsening palpitations,lumalalang malakas na tibok ng puso,nagrabe nga kusog nga pitik sa kasingkasing,draft
+palpitations,Cardiovascular,10,ongoing palpitations,tuloy tuloy na malakas na tibok ng puso,padayon nga kusog nga pitik sa kasingkasing,draft
+ankle_swelling,Cardiovascular,1,ankle swelling,pamamaga ng bukung bukong,hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,2,persistent ankle swelling,patuloy na pamamaga ng bukung bukong,padayon nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,3,recurring ankle swelling,paulit ulit na pamamaga ng bukung bukong,balik balik nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,4,new ankle swelling,bagong pamamaga ng bukung bukong,bag o nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,5,mild ankle swelling,banayad na pamamaga ng bukung bukong,gaan nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,6,severe ankle swelling,matinding pamamaga ng bukung bukong,grabe nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,7,sudden ankle swelling,biglang pamamaga ng bukung bukong,kalit nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,8,occasional ankle swelling,paminsan minsang pamamaga ng bukung bukong,usahay nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,9,worsening ankle swelling,lumalalang pamamaga ng bukung bukong,nagrabe nga hubag sa buolbuol,draft
+ankle_swelling,Cardiovascular,10,ongoing ankle swelling,tuloy tuloy na pamamaga ng bukung bukong,padayon nga hubag sa buolbuol,draft
+cold_hands,Cardiovascular,1,cold hands,malamig na kamay,bugnaw nga kamot,draft
+cold_hands,Cardiovascular,2,persistent cold hands,patuloy na malamig na kamay,padayon nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,3,recurring cold hands,paulit ulit na malamig na kamay,balik balik nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,4,new cold hands,bagong malamig na kamay,bag o nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,5,mild cold hands,banayad na malamig na kamay,gaan nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,6,severe cold hands,matinding malamig na kamay,grabe nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,7,sudden cold hands,biglang malamig na kamay,kalit nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,8,occasional cold hands,paminsan minsang malamig na kamay,usahay nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,9,worsening cold hands,lumalalang malamig na kamay,nagrabe nga bugnaw nga kamot,draft
+cold_hands,Cardiovascular,10,ongoing cold hands,tuloy tuloy na malamig na kamay,padayon nga bugnaw nga kamot,draft
+cold_feet,Cardiovascular,1,cold feet,malamig na paa,bugnaw nga tiil,draft
+cold_feet,Cardiovascular,2,persistent cold feet,patuloy na malamig na paa,padayon nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,3,recurring cold feet,paulit ulit na malamig na paa,balik balik nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,4,new cold feet,bagong malamig na paa,bag o nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,5,mild cold feet,banayad na malamig na paa,gaan nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,6,severe cold feet,matinding malamig na paa,grabe nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,7,sudden cold feet,biglang malamig na paa,kalit nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,8,occasional cold feet,paminsan minsang malamig na paa,usahay nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,9,worsening cold feet,lumalalang malamig na paa,nagrabe nga bugnaw nga tiil,draft
+cold_feet,Cardiovascular,10,ongoing cold feet,tuloy tuloy na malamig na paa,padayon nga bugnaw nga tiil,draft
+nausea,Digestive,1,nausea,pagduduwal,kasukaon,draft
+nausea,Digestive,2,persistent nausea,patuloy na pagduduwal,padayon nga kasukaon,draft
+nausea,Digestive,3,recurring nausea,paulit ulit na pagduduwal,balik balik nga kasukaon,draft
+nausea,Digestive,4,new nausea,bagong pagduduwal,bag o nga kasukaon,draft
+nausea,Digestive,5,mild nausea,banayad na pagduduwal,gaan nga kasukaon,draft
+nausea,Digestive,6,severe nausea,matinding pagduduwal,grabe nga kasukaon,draft
+nausea,Digestive,7,sudden nausea,biglang pagduduwal,kalit nga kasukaon,draft
+nausea,Digestive,8,occasional nausea,paminsan minsang pagduduwal,usahay nga kasukaon,draft
+nausea,Digestive,9,worsening nausea,lumalalang pagduduwal,nagrabe nga kasukaon,draft
+nausea,Digestive,10,ongoing nausea,tuloy tuloy na pagduduwal,padayon nga kasukaon,draft
+vomiting,Digestive,1,vomiting,pagsusuka,pagsuka,draft
+vomiting,Digestive,2,persistent vomiting,patuloy na pagsusuka,padayon nga pagsuka,draft
+vomiting,Digestive,3,recurring vomiting,paulit ulit na pagsusuka,balik balik nga pagsuka,draft
+vomiting,Digestive,4,new vomiting,bagong pagsusuka,bag o nga pagsuka,draft
+vomiting,Digestive,5,mild vomiting,banayad na pagsusuka,gaan nga pagsuka,draft
+vomiting,Digestive,6,severe vomiting,matinding pagsusuka,grabe nga pagsuka,draft
+vomiting,Digestive,7,sudden vomiting,biglang pagsusuka,kalit nga pagsuka,draft
+vomiting,Digestive,8,occasional vomiting,paminsan minsang pagsusuka,usahay nga pagsuka,draft
+vomiting,Digestive,9,worsening vomiting,lumalalang pagsusuka,nagrabe nga pagsuka,draft
+vomiting,Digestive,10,ongoing vomiting,tuloy tuloy na pagsusuka,padayon nga pagsuka,draft
+diarrhea,Digestive,1,diarrhea,pagtatae,kalibanga,draft
+diarrhea,Digestive,2,persistent diarrhea,patuloy na pagtatae,padayon nga kalibanga,draft
+diarrhea,Digestive,3,recurring diarrhea,paulit ulit na pagtatae,balik balik nga kalibanga,draft
+diarrhea,Digestive,4,new diarrhea,bagong pagtatae,bag o nga kalibanga,draft
+diarrhea,Digestive,5,mild diarrhea,banayad na pagtatae,gaan nga kalibanga,draft
+diarrhea,Digestive,6,severe diarrhea,matinding pagtatae,grabe nga kalibanga,draft
+diarrhea,Digestive,7,sudden diarrhea,biglang pagtatae,kalit nga kalibanga,draft
+diarrhea,Digestive,8,occasional diarrhea,paminsan minsang pagtatae,usahay nga kalibanga,draft
+diarrhea,Digestive,9,worsening diarrhea,lumalalang pagtatae,nagrabe nga kalibanga,draft
+diarrhea,Digestive,10,ongoing diarrhea,tuloy tuloy na pagtatae,padayon nga kalibanga,draft
+abdominal_pain,Digestive,1,abdominal pain,sakit ng tiyan,sakit sa tiyan,draft
+abdominal_pain,Digestive,2,persistent abdominal pain,patuloy na sakit ng tiyan,padayon nga sakit sa tiyan,draft
+abdominal_pain,Digestive,3,recurring abdominal pain,paulit ulit na sakit ng tiyan,balik balik nga sakit sa tiyan,draft
+abdominal_pain,Digestive,4,new abdominal pain,bagong sakit ng tiyan,bag o nga sakit sa tiyan,draft
+abdominal_pain,Digestive,5,mild abdominal pain,banayad na sakit ng tiyan,gaan nga sakit sa tiyan,draft
+abdominal_pain,Digestive,6,severe abdominal pain,matinding sakit ng tiyan,grabe nga sakit sa tiyan,draft
+abdominal_pain,Digestive,7,sudden abdominal pain,biglang sakit ng tiyan,kalit nga sakit sa tiyan,draft
+abdominal_pain,Digestive,8,occasional abdominal pain,paminsan minsang sakit ng tiyan,usahay nga sakit sa tiyan,draft
+abdominal_pain,Digestive,9,worsening abdominal pain,lumalalang sakit ng tiyan,nagrabe nga sakit sa tiyan,draft
+abdominal_pain,Digestive,10,ongoing abdominal pain,tuloy tuloy na sakit ng tiyan,padayon nga sakit sa tiyan,draft
+constipation,Digestive,1,constipation,hirap dumumi,lisod malibang,draft
+constipation,Digestive,2,persistent constipation,patuloy na hirap dumumi,padayon nga lisod malibang,draft
+constipation,Digestive,3,recurring constipation,paulit ulit na hirap dumumi,balik balik nga lisod malibang,draft
+constipation,Digestive,4,new constipation,bagong hirap dumumi,bag o nga lisod malibang,draft
+constipation,Digestive,5,mild constipation,banayad na hirap dumumi,gaan nga lisod malibang,draft
+constipation,Digestive,6,severe constipation,matinding hirap dumumi,grabe nga lisod malibang,draft
+constipation,Digestive,7,sudden constipation,biglang hirap dumumi,kalit nga lisod malibang,draft
+constipation,Digestive,8,occasional constipation,paminsan minsang hirap dumumi,usahay nga lisod malibang,draft
+constipation,Digestive,9,worsening constipation,lumalalang hirap dumumi,nagrabe nga lisod malibang,draft
+constipation,Digestive,10,ongoing constipation,tuloy tuloy na hirap dumumi,padayon nga lisod malibang,draft
+bloating,Digestive,1,bloating,kabag,kabag,draft
+bloating,Digestive,2,persistent bloating,patuloy na kabag,padayon nga kabag,draft
+bloating,Digestive,3,recurring bloating,paulit ulit na kabag,balik balik nga kabag,draft
+bloating,Digestive,4,new bloating,bagong kabag,bag o nga kabag,draft
+bloating,Digestive,5,mild bloating,banayad na kabag,gaan nga kabag,draft
+bloating,Digestive,6,severe bloating,matinding kabag,grabe nga kabag,draft
+bloating,Digestive,7,sudden bloating,biglang kabag,kalit nga kabag,draft
+bloating,Digestive,8,occasional bloating,paminsan minsang kabag,usahay nga kabag,draft
+bloating,Digestive,9,worsening bloating,lumalalang kabag,nagrabe nga kabag,draft
+bloating,Digestive,10,ongoing bloating,tuloy tuloy na kabag,padayon nga kabag,draft
+heartburn,Digestive,1,heartburn,hapdi sa dibdib,hapdos sa dughan,draft
+heartburn,Digestive,2,persistent heartburn,patuloy na hapdi sa dibdib,padayon nga hapdos sa dughan,draft
+heartburn,Digestive,3,recurring heartburn,paulit ulit na hapdi sa dibdib,balik balik nga hapdos sa dughan,draft
+heartburn,Digestive,4,new heartburn,bagong hapdi sa dibdib,bag o nga hapdos sa dughan,draft
+heartburn,Digestive,5,mild heartburn,banayad na hapdi sa dibdib,gaan nga hapdos sa dughan,draft
+heartburn,Digestive,6,severe heartburn,matinding hapdi sa dibdib,grabe nga hapdos sa dughan,draft
+heartburn,Digestive,7,sudden heartburn,biglang hapdi sa dibdib,kalit nga hapdos sa dughan,draft
+heartburn,Digestive,8,occasional heartburn,paminsan minsang hapdi sa dibdib,usahay nga hapdos sa dughan,draft
+heartburn,Digestive,9,worsening heartburn,lumalalang hapdi sa dibdib,nagrabe nga hapdos sa dughan,draft
+heartburn,Digestive,10,ongoing heartburn,tuloy tuloy na hapdi sa dibdib,padayon nga hapdos sa dughan,draft
+belching,Digestive,1,belching,pagdighay,pagdighay,draft
+belching,Digestive,2,persistent belching,patuloy na pagdighay,padayon nga pagdighay,draft
+belching,Digestive,3,recurring belching,paulit ulit na pagdighay,balik balik nga pagdighay,draft
+belching,Digestive,4,new belching,bagong pagdighay,bag o nga pagdighay,draft
+belching,Digestive,5,mild belching,banayad na pagdighay,gaan nga pagdighay,draft
+belching,Digestive,6,severe belching,matinding pagdighay,grabe nga pagdighay,draft
+belching,Digestive,7,sudden belching,biglang pagdighay,kalit nga pagdighay,draft
+belching,Digestive,8,occasional belching,paminsan minsang pagdighay,usahay nga pagdighay,draft
+belching,Digestive,9,worsening belching,lumalalang pagdighay,nagrabe nga pagdighay,draft
+belching,Digestive,10,ongoing belching,tuloy tuloy na pagdighay,padayon nga pagdighay,draft
+hiccups,Digestive,1,hiccups,sinok,sihok,draft
+hiccups,Digestive,2,persistent hiccups,patuloy na sinok,padayon nga sihok,draft
+hiccups,Digestive,3,recurring hiccups,paulit ulit na sinok,balik balik nga sihok,draft
+hiccups,Digestive,4,new hiccups,bagong sinok,bag o nga sihok,draft
+hiccups,Digestive,5,mild hiccups,banayad na sinok,gaan nga sihok,draft
+hiccups,Digestive,6,severe hiccups,matinding sinok,grabe nga sihok,draft
+hiccups,Digestive,7,sudden hiccups,biglang sinok,kalit nga sihok,draft
+hiccups,Digestive,8,occasional hiccups,paminsan minsang sinok,usahay nga sihok,draft
+hiccups,Digestive,9,worsening hiccups,lumalalang sinok,nagrabe nga sihok,draft
+hiccups,Digestive,10,ongoing hiccups,tuloy tuloy na sinok,padayon nga sihok,draft
+difficulty_swallowing,Digestive,1,difficulty swallowing,hirap lumunok,lisod motulon,draft
+difficulty_swallowing,Digestive,2,persistent difficulty swallowing,patuloy na hirap lumunok,padayon nga lisod motulon,draft
+difficulty_swallowing,Digestive,3,recurring difficulty swallowing,paulit ulit na hirap lumunok,balik balik nga lisod motulon,draft
+difficulty_swallowing,Digestive,4,new difficulty swallowing,bagong hirap lumunok,bag o nga lisod motulon,draft
+difficulty_swallowing,Digestive,5,mild difficulty swallowing,banayad na hirap lumunok,gaan nga lisod motulon,draft
+difficulty_swallowing,Digestive,6,severe difficulty swallowing,matinding hirap lumunok,grabe nga lisod motulon,draft
+difficulty_swallowing,Digestive,7,sudden difficulty swallowing,biglang hirap lumunok,kalit nga lisod motulon,draft
+difficulty_swallowing,Digestive,8,occasional difficulty swallowing,paminsan minsang hirap lumunok,usahay nga lisod motulon,draft
+difficulty_swallowing,Digestive,9,worsening difficulty swallowing,lumalalang hirap lumunok,nagrabe nga lisod motulon,draft
+difficulty_swallowing,Digestive,10,ongoing difficulty swallowing,tuloy tuloy na hirap lumunok,padayon nga lisod motulon,draft
+blood_in_stool,Digestive,1,blood in stool,dugo sa dumi,dugo sa tae,draft
+blood_in_stool,Digestive,2,persistent blood in stool,patuloy na dugo sa dumi,padayon nga dugo sa tae,draft
+blood_in_stool,Digestive,3,recurring blood in stool,paulit ulit na dugo sa dumi,balik balik nga dugo sa tae,draft
+blood_in_stool,Digestive,4,new blood in stool,bagong dugo sa dumi,bag o nga dugo sa tae,draft
+blood_in_stool,Digestive,5,mild blood in stool,banayad na dugo sa dumi,gaan nga dugo sa tae,draft
+blood_in_stool,Digestive,6,severe blood in stool,matinding dugo sa dumi,grabe nga dugo sa tae,draft
+blood_in_stool,Digestive,7,sudden blood in stool,biglang dugo sa dumi,kalit nga dugo sa tae,draft
+blood_in_stool,Digestive,8,occasional blood in stool,paminsan minsang dugo sa dumi,usahay nga dugo sa tae,draft
+blood_in_stool,Digestive,9,worsening blood in stool,lumalalang dugo sa dumi,nagrabe nga dugo sa tae,draft
+blood_in_stool,Digestive,10,ongoing blood in stool,tuloy tuloy na dugo sa dumi,padayon nga dugo sa tae,draft
+blood_in_vomit,Digestive,1,blood in vomit,dugo sa suka,dugo sa suka,draft
+blood_in_vomit,Digestive,2,persistent blood in vomit,patuloy na dugo sa suka,padayon nga dugo sa suka,draft
+blood_in_vomit,Digestive,3,recurring blood in vomit,paulit ulit na dugo sa suka,balik balik nga dugo sa suka,draft
+blood_in_vomit,Digestive,4,new blood in vomit,bagong dugo sa suka,bag o nga dugo sa suka,draft
+blood_in_vomit,Digestive,5,mild blood in vomit,banayad na dugo sa suka,gaan nga dugo sa suka,draft
+blood_in_vomit,Digestive,6,severe blood in vomit,matinding dugo sa suka,grabe nga dugo sa suka,draft
+blood_in_vomit,Digestive,7,sudden blood in vomit,biglang dugo sa suka,kalit nga dugo sa suka,draft
+blood_in_vomit,Digestive,8,occasional blood in vomit,paminsan minsang dugo sa suka,usahay nga dugo sa suka,draft
+blood_in_vomit,Digestive,9,worsening blood in vomit,lumalalang dugo sa suka,nagrabe nga dugo sa suka,draft
+blood_in_vomit,Digestive,10,ongoing blood in vomit,tuloy tuloy na dugo sa suka,padayon nga dugo sa suka,draft
+rash,Skin,1,rash,pantal,rashes,draft
+rash,Skin,2,persistent rash,patuloy na pantal,padayon nga rashes,draft
+rash,Skin,3,recurring rash,paulit ulit na pantal,balik balik nga rashes,draft
+rash,Skin,4,new rash,bagong pantal,bag o nga rashes,draft
+rash,Skin,5,mild rash,banayad na pantal,gaan nga rashes,draft
+rash,Skin,6,severe rash,matinding pantal,grabe nga rashes,draft
+rash,Skin,7,sudden rash,biglang pantal,kalit nga rashes,draft
+rash,Skin,8,occasional rash,paminsan minsang pantal,usahay nga rashes,draft
+rash,Skin,9,worsening rash,lumalalang pantal,nagrabe nga rashes,draft
+rash,Skin,10,ongoing rash,tuloy tuloy na pantal,padayon nga rashes,draft
+itching,Skin,1,itching,pangangati,katol,draft
+itching,Skin,2,persistent itching,patuloy na pangangati,padayon nga katol,draft
+itching,Skin,3,recurring itching,paulit ulit na pangangati,balik balik nga katol,draft
+itching,Skin,4,new itching,bagong pangangati,bag o nga katol,draft
+itching,Skin,5,mild itching,banayad na pangangati,gaan nga katol,draft
+itching,Skin,6,severe itching,matinding pangangati,grabe nga katol,draft
+itching,Skin,7,sudden itching,biglang pangangati,kalit nga katol,draft
+itching,Skin,8,occasional itching,paminsan minsang pangangati,usahay nga katol,draft
+itching,Skin,9,worsening itching,lumalalang pangangati,nagrabe nga katol,draft
+itching,Skin,10,ongoing itching,tuloy tuloy na pangangati,padayon nga katol,draft
+dry_skin,Skin,1,dry skin,tuyong balat,uga nga panit,draft
+dry_skin,Skin,2,persistent dry skin,patuloy na tuyong balat,padayon nga uga nga panit,draft
+dry_skin,Skin,3,recurring dry skin,paulit ulit na tuyong balat,balik balik nga uga nga panit,draft
+dry_skin,Skin,4,new dry skin,bagong tuyong balat,bag o nga uga nga panit,draft
+dry_skin,Skin,5,mild dry skin,banayad na tuyong balat,gaan nga uga nga panit,draft
+dry_skin,Skin,6,severe dry skin,matinding tuyong balat,grabe nga uga nga panit,draft
+dry_skin,Skin,7,sudden dry skin,biglang tuyong balat,kalit nga uga nga panit,draft
+dry_skin,Skin,8,occasional dry skin,paminsan minsang tuyong balat,usahay nga uga nga panit,draft
+dry_skin,Skin,9,worsening dry skin,lumalalang tuyong balat,nagrabe nga uga nga panit,draft
+dry_skin,Skin,10,ongoing dry skin,tuloy tuloy na tuyong balat,padayon nga uga nga panit,draft
+skin_redness,Skin,1,skin redness,pamumula ng balat,pagkapula sa panit,draft
+skin_redness,Skin,2,persistent skin redness,patuloy na pamumula ng balat,padayon nga pagkapula sa panit,draft
+skin_redness,Skin,3,recurring skin redness,paulit ulit na pamumula ng balat,balik balik nga pagkapula sa panit,draft
+skin_redness,Skin,4,new skin redness,bagong pamumula ng balat,bag o nga pagkapula sa panit,draft
+skin_redness,Skin,5,mild skin redness,banayad na pamumula ng balat,gaan nga pagkapula sa panit,draft
+skin_redness,Skin,6,severe skin redness,matinding pamumula ng balat,grabe nga pagkapula sa panit,draft
+skin_redness,Skin,7,sudden skin redness,biglang pamumula ng balat,kalit nga pagkapula sa panit,draft
+skin_redness,Skin,8,occasional skin redness,paminsan minsang pamumula ng balat,usahay nga pagkapula sa panit,draft
+skin_redness,Skin,9,worsening skin redness,lumalalang pamumula ng balat,nagrabe nga pagkapula sa panit,draft
+skin_redness,Skin,10,ongoing skin redness,tuloy tuloy na pamumula ng balat,padayon nga pagkapula sa panit,draft
+blisters,Skin,1,blisters,paltos,paltos,draft
+blisters,Skin,2,persistent blisters,patuloy na paltos,padayon nga paltos,draft
+blisters,Skin,3,recurring blisters,paulit ulit na paltos,balik balik nga paltos,draft
+blisters,Skin,4,new blisters,bagong paltos,bag o nga paltos,draft
+blisters,Skin,5,mild blisters,banayad na paltos,gaan nga paltos,draft
+blisters,Skin,6,severe blisters,matinding paltos,grabe nga paltos,draft
+blisters,Skin,7,sudden blisters,biglang paltos,kalit nga paltos,draft
+blisters,Skin,8,occasional blisters,paminsan minsang paltos,usahay nga paltos,draft
+blisters,Skin,9,worsening blisters,lumalalang paltos,nagrabe nga paltos,draft
+blisters,Skin,10,ongoing blisters,tuloy tuloy na paltos,padayon nga paltos,draft
+bruising,Skin,1,bruising,pagpapasa,lagom sa panit,draft
+bruising,Skin,2,persistent bruising,patuloy na pagpapasa,padayon nga lagom sa panit,draft
+bruising,Skin,3,recurring bruising,paulit ulit na pagpapasa,balik balik nga lagom sa panit,draft
+bruising,Skin,4,new bruising,bagong pagpapasa,bag o nga lagom sa panit,draft
+bruising,Skin,5,mild bruising,banayad na pagpapasa,gaan nga lagom sa panit,draft
+bruising,Skin,6,severe bruising,matinding pagpapasa,grabe nga lagom sa panit,draft
+bruising,Skin,7,sudden bruising,biglang pagpapasa,kalit nga lagom sa panit,draft
+bruising,Skin,8,occasional bruising,paminsan minsang pagpapasa,usahay nga lagom sa panit,draft
+bruising,Skin,9,worsening bruising,lumalalang pagpapasa,nagrabe nga lagom sa panit,draft
+bruising,Skin,10,ongoing bruising,tuloy tuloy na pagpapasa,padayon nga lagom sa panit,draft
+hair_loss,Skin,1,hair loss,paglalagas ng buhok,pagkalagas sa buhok,draft
+hair_loss,Skin,2,persistent hair loss,patuloy na paglalagas ng buhok,padayon nga pagkalagas sa buhok,draft
+hair_loss,Skin,3,recurring hair loss,paulit ulit na paglalagas ng buhok,balik balik nga pagkalagas sa buhok,draft
+hair_loss,Skin,4,new hair loss,bagong paglalagas ng buhok,bag o nga pagkalagas sa buhok,draft
+hair_loss,Skin,5,mild hair loss,banayad na paglalagas ng buhok,gaan nga pagkalagas sa buhok,draft
+hair_loss,Skin,6,severe hair loss,matinding paglalagas ng buhok,grabe nga pagkalagas sa buhok,draft
+hair_loss,Skin,7,sudden hair loss,biglang paglalagas ng buhok,kalit nga pagkalagas sa buhok,draft
+hair_loss,Skin,8,occasional hair loss,paminsan minsang paglalagas ng buhok,usahay nga pagkalagas sa buhok,draft
+hair_loss,Skin,9,worsening hair loss,lumalalang paglalagas ng buhok,nagrabe nga pagkalagas sa buhok,draft
+hair_loss,Skin,10,ongoing hair loss,tuloy tuloy na paglalagas ng buhok,padayon nga pagkalagas sa buhok,draft
+dandruff,Skin,1,dandruff,balakubak,kaspa,draft
+dandruff,Skin,2,persistent dandruff,patuloy na balakubak,padayon nga kaspa,draft
+dandruff,Skin,3,recurring dandruff,paulit ulit na balakubak,balik balik nga kaspa,draft
+dandruff,Skin,4,new dandruff,bagong balakubak,bag o nga kaspa,draft
+dandruff,Skin,5,mild dandruff,banayad na balakubak,gaan nga kaspa,draft
+dandruff,Skin,6,severe dandruff,matinding balakubak,grabe nga kaspa,draft
+dandruff,Skin,7,sudden dandruff,biglang balakubak,kalit nga kaspa,draft
+dandruff,Skin,8,occasional dandruff,paminsan minsang balakubak,usahay nga kaspa,draft
+dandruff,Skin,9,worsening dandruff,lumalalang balakubak,nagrabe nga kaspa,draft
+dandruff,Skin,10,ongoing dandruff,tuloy tuloy na balakubak,padayon nga kaspa,draft
+brittle_nails,Skin,1,brittle nails,marupok na kuko,daling mabali nga kuko,draft
+brittle_nails,Skin,2,persistent brittle nails,patuloy na marupok na kuko,padayon nga daling mabali nga kuko,draft
+brittle_nails,Skin,3,recurring brittle nails,paulit ulit na marupok na kuko,balik balik nga daling mabali nga kuko,draft
+brittle_nails,Skin,4,new brittle nails,bagong marupok na kuko,bag o nga daling mabali nga kuko,draft
+brittle_nails,Skin,5,mild brittle nails,banayad na marupok na kuko,gaan nga daling mabali nga kuko,draft
+brittle_nails,Skin,6,severe brittle nails,matinding marupok na kuko,grabe nga daling mabali nga kuko,draft
+brittle_nails,Skin,7,sudden brittle nails,biglang marupok na kuko,kalit nga daling mabali nga kuko,draft
+brittle_nails,Skin,8,occasional brittle nails,paminsan minsang marupok na kuko,usahay nga daling mabali nga kuko,draft
+brittle_nails,Skin,9,worsening brittle nails,lumalalang marupok na kuko,nagrabe nga daling mabali nga kuko,draft
+brittle_nails,Skin,10,ongoing brittle nails,tuloy tuloy na marupok na kuko,padayon nga daling mabali nga kuko,draft
+back_pain,Musculoskeletal,1,back pain,sakit ng likod,sakit sa likod,draft
+back_pain,Musculoskeletal,2,persistent back pain,patuloy na sakit ng likod,padayon nga sakit sa likod,draft
+back_pain,Musculoskeletal,3,recurring back pain,paulit ulit na sakit ng likod,balik balik nga sakit sa likod,draft
+back_pain,Musculoskeletal,4,new back pain,bagong sakit ng likod,bag o nga sakit sa likod,draft
+back_pain,Musculoskeletal,5,mild back pain,banayad na sakit ng likod,gaan nga sakit sa likod,draft
+back_pain,Musculoskeletal,6,severe back pain,matinding sakit ng likod,grabe nga sakit sa likod,draft
+back_pain,Musculoskeletal,7,sudden back pain,biglang sakit ng likod,kalit nga sakit sa likod,draft
+back_pain,Musculoskeletal,8,occasional back pain,paminsan minsang sakit ng likod,usahay nga sakit sa likod,draft
+back_pain,Musculoskeletal,9,worsening back pain,lumalalang sakit ng likod,nagrabe nga sakit sa likod,draft
+back_pain,Musculoskeletal,10,ongoing back pain,tuloy tuloy na sakit ng likod,padayon nga sakit sa likod,draft
+neck_pain,Musculoskeletal,1,neck pain,sakit ng leeg,sakit sa liog,draft
+neck_pain,Musculoskeletal,2,persistent neck pain,patuloy na sakit ng leeg,padayon nga sakit sa liog,draft
+neck_pain,Musculoskeletal,3,recurring neck pain,paulit ulit na sakit ng leeg,balik balik nga sakit sa liog,draft
+neck_pain,Musculoskeletal,4,new neck pain,bagong sakit ng leeg,bag o nga sakit sa liog,draft
+neck_pain,Musculoskeletal,5,mild neck pain,banayad na sakit ng leeg,gaan nga sakit sa liog,draft
+neck_pain,Musculoskeletal,6,severe neck pain,matinding sakit ng leeg,grabe nga sakit sa liog,draft
+neck_pain,Musculoskeletal,7,sudden neck pain,biglang sakit ng leeg,kalit nga sakit sa liog,draft
+neck_pain,Musculoskeletal,8,occasional neck pain,paminsan minsang sakit ng leeg,usahay nga sakit sa liog,draft
+neck_pain,Musculoskeletal,9,worsening neck pain,lumalalang sakit ng leeg,nagrabe nga sakit sa liog,draft
+neck_pain,Musculoskeletal,10,ongoing neck pain,tuloy tuloy na sakit ng leeg,padayon nga sakit sa liog,draft
+stiff_neck,Musculoskeletal,1,stiff neck,paninigas ng leeg,gahi nga liog,draft
+stiff_neck,Musculoskeletal,2,persistent stiff neck,patuloy na paninigas ng leeg,padayon nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,3,recurring stiff neck,paulit ulit na paninigas ng leeg,balik balik nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,4,new stiff neck,bagong paninigas ng leeg,bag o nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,5,mild stiff neck,banayad na paninigas ng leeg,gaan nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,6,severe stiff neck,matinding paninigas ng leeg,grabe nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,7,sudden stiff neck,biglang paninigas ng leeg,kalit nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,8,occasional stiff neck,paminsan minsang paninigas ng leeg,usahay nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,9,worsening stiff neck,lumalalang paninigas ng leeg,nagrabe nga gahi nga liog,draft
+stiff_neck,Musculoskeletal,10,ongoing stiff neck,tuloy tuloy na paninigas ng leeg,padayon nga gahi nga liog,draft
+joint_pain,Musculoskeletal,1,joint pain,sakit ng kasukasuan,sakit sa lutahan,draft
+joint_pain,Musculoskeletal,2,persistent joint pain,patuloy na sakit ng kasukasuan,padayon nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,3,recurring joint pain,paulit ulit na sakit ng kasukasuan,balik balik nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,4,new joint pain,bagong sakit ng kasukasuan,bag o nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,5,mild joint pain,banayad na sakit ng kasukasuan,gaan nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,6,severe joint pain,matinding sakit ng kasukasuan,grabe nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,7,sudden joint pain,biglang sakit ng kasukasuan,kalit nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,8,occasional joint pain,paminsan minsang sakit ng kasukasuan,usahay nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,9,worsening joint pain,lumalalang sakit ng kasukasuan,nagrabe nga sakit sa lutahan,draft
+joint_pain,Musculoskeletal,10,ongoing joint pain,tuloy tuloy na sakit ng kasukasuan,padayon nga sakit sa lutahan,draft
+muscle_pain,Musculoskeletal,1,muscle pain,sakit ng kalamnan,sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,2,persistent muscle pain,patuloy na sakit ng kalamnan,padayon nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,3,recurring muscle pain,paulit ulit na sakit ng kalamnan,balik balik nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,4,new muscle pain,bagong sakit ng kalamnan,bag o nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,5,mild muscle pain,banayad na sakit ng kalamnan,gaan nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,6,severe muscle pain,matinding sakit ng kalamnan,grabe nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,7,sudden muscle pain,biglang sakit ng kalamnan,kalit nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,8,occasional muscle pain,paminsan minsang sakit ng kalamnan,usahay nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,9,worsening muscle pain,lumalalang sakit ng kalamnan,nagrabe nga sakit sa kaunoran,draft
+muscle_pain,Musculoskeletal,10,ongoing muscle pain,tuloy tuloy na sakit ng kalamnan,padayon nga sakit sa kaunoran,draft
+muscle_cramps,Musculoskeletal,1,muscle cramps,pulikat,pulikat,draft
+muscle_cramps,Musculoskeletal,2,persistent muscle cramps,patuloy na pulikat,padayon nga pulikat,draft
+muscle_cramps,Musculoskeletal,3,recurring muscle cramps,paulit ulit na pulikat,balik balik nga pulikat,draft
+muscle_cramps,Musculoskeletal,4,new muscle cramps,bagong pulikat,bag o nga pulikat,draft
+muscle_cramps,Musculoskeletal,5,mild muscle cramps,banayad na pulikat,gaan nga pulikat,draft
+muscle_cramps,Musculoskeletal,6,severe muscle cramps,matinding pulikat,grabe nga pulikat,draft
+muscle_cramps,Musculoskeletal,7,sudden muscle cramps,biglang pulikat,kalit nga pulikat,draft
+muscle_cramps,Musculoskeletal,8,occasional muscle cramps,paminsan minsang pulikat,usahay nga pulikat,draft
+muscle_cramps,Musculoskeletal,9,worsening muscle cramps,lumalalang pulikat,nagrabe nga pulikat,draft
+muscle_cramps,Musculoskeletal,10,ongoing muscle cramps,tuloy tuloy na pulikat,padayon nga pulikat,draft
+knee_pain,Musculoskeletal,1,knee pain,sakit ng tuhod,sakit sa tuhod,draft
+knee_pain,Musculoskeletal,2,persistent knee pain,patuloy na sakit ng tuhod,padayon nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,3,recurring knee pain,paulit ulit na sakit ng tuhod,balik balik nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,4,new knee pain,bagong sakit ng tuhod,bag o nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,5,mild knee pain,banayad na sakit ng tuhod,gaan nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,6,severe knee pain,matinding sakit ng tuhod,grabe nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,7,sudden knee pain,biglang sakit ng tuhod,kalit nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,8,occasional knee pain,paminsan minsang sakit ng tuhod,usahay nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,9,worsening knee pain,lumalalang sakit ng tuhod,nagrabe nga sakit sa tuhod,draft
+knee_pain,Musculoskeletal,10,ongoing knee pain,tuloy tuloy na sakit ng tuhod,padayon nga sakit sa tuhod,draft
+shoulder_pain,Musculoskeletal,1,shoulder pain,sakit ng balikat,sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,2,persistent shoulder pain,patuloy na sakit ng balikat,padayon nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,3,recurring shoulder pain,paulit ulit na sakit ng balikat,balik balik nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,4,new shoulder pain,bagong sakit ng balikat,bag o nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,5,mild shoulder pain,banayad na sakit ng balikat,gaan nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,6,severe shoulder pain,matinding sakit ng balikat,grabe nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,7,sudden shoulder pain,biglang sakit ng balikat,kalit nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,8,occasional shoulder pain,paminsan minsang sakit ng balikat,usahay nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,9,worsening shoulder pain,lumalalang sakit ng balikat,nagrabe nga sakit sa abaga,draft
+shoulder_pain,Musculoskeletal,10,ongoing shoulder pain,tuloy tuloy na sakit ng balikat,padayon nga sakit sa abaga,draft
+wrist_pain,Musculoskeletal,1,wrist pain,sakit ng pulsuhan,sakit sa pulso,draft
+wrist_pain,Musculoskeletal,2,persistent wrist pain,patuloy na sakit ng pulsuhan,padayon nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,3,recurring wrist pain,paulit ulit na sakit ng pulsuhan,balik balik nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,4,new wrist pain,bagong sakit ng pulsuhan,bag o nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,5,mild wrist pain,banayad na sakit ng pulsuhan,gaan nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,6,severe wrist pain,matinding sakit ng pulsuhan,grabe nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,7,sudden wrist pain,biglang sakit ng pulsuhan,kalit nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,8,occasional wrist pain,paminsan minsang sakit ng pulsuhan,usahay nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,9,worsening wrist pain,lumalalang sakit ng pulsuhan,nagrabe nga sakit sa pulso,draft
+wrist_pain,Musculoskeletal,10,ongoing wrist pain,tuloy tuloy na sakit ng pulsuhan,padayon nga sakit sa pulso,draft
+hip_pain,Musculoskeletal,1,hip pain,sakit ng balakang,sakit sa hawak,draft
+hip_pain,Musculoskeletal,2,persistent hip pain,patuloy na sakit ng balakang,padayon nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,3,recurring hip pain,paulit ulit na sakit ng balakang,balik balik nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,4,new hip pain,bagong sakit ng balakang,bag o nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,5,mild hip pain,banayad na sakit ng balakang,gaan nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,6,severe hip pain,matinding sakit ng balakang,grabe nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,7,sudden hip pain,biglang sakit ng balakang,kalit nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,8,occasional hip pain,paminsan minsang sakit ng balakang,usahay nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,9,worsening hip pain,lumalalang sakit ng balakang,nagrabe nga sakit sa hawak,draft
+hip_pain,Musculoskeletal,10,ongoing hip pain,tuloy tuloy na sakit ng balakang,padayon nga sakit sa hawak,draft
+painful_urination,Urinary,1,painful urination,masakit umihi,sakit mangihi,draft
+painful_urination,Urinary,2,persistent painful urination,patuloy na masakit umihi,padayon nga sakit mangihi,draft
+painful_urination,Urinary,3,recurring painful urination,paulit ulit na masakit umihi,balik balik nga sakit mangihi,draft
+painful_urination,Urinary,4,new painful urination,bagong masakit umihi,bag o nga sakit mangihi,draft
+painful_urination,Urinary,5,mild painful urination,banayad na masakit umihi,gaan nga sakit mangihi,draft
+painful_urination,Urinary,6,severe painful urination,matinding masakit umihi,grabe nga sakit mangihi,draft
+painful_urination,Urinary,7,sudden painful urination,biglang masakit umihi,kalit nga sakit mangihi,draft
+painful_urination,Urinary,8,occasional painful urination,paminsan minsang masakit umihi,usahay nga sakit mangihi,draft
+painful_urination,Urinary,9,worsening painful urination,lumalalang masakit umihi,nagrabe nga sakit mangihi,draft
+painful_urination,Urinary,10,ongoing painful urination,tuloy tuloy na masakit umihi,padayon nga sakit mangihi,draft
+frequent_urination,Urinary,1,frequent urination,madalas umihi,sige pangihi,draft
+frequent_urination,Urinary,2,persistent frequent urination,patuloy na madalas umihi,padayon nga sige pangihi,draft
+frequent_urination,Urinary,3,recurring frequent urination,paulit ulit na madalas umihi,balik balik nga sige pangihi,draft
+frequent_urination,Urinary,4,new frequent urination,bagong madalas umihi,bag o nga sige pangihi,draft
+frequent_urination,Urinary,5,mild frequent urination,banayad na madalas umihi,gaan nga sige pangihi,draft
+frequent_urination,Urinary,6,severe frequent urination,matinding madalas umihi,grabe nga sige pangihi,draft
+frequent_urination,Urinary,7,sudden frequent urination,biglang madalas umihi,kalit nga sige pangihi,draft
+frequent_urination,Urinary,8,occasional frequent urination,paminsan minsang madalas umihi,usahay nga sige pangihi,draft
+frequent_urination,Urinary,9,worsening frequent urination,lumalalang madalas umihi,nagrabe nga sige pangihi,draft
+frequent_urination,Urinary,10,ongoing frequent urination,tuloy tuloy na madalas umihi,padayon nga sige pangihi,draft
+blood_in_urine,Urinary,1,blood in urine,dugo sa ihi,dugo sa ihi,draft
+blood_in_urine,Urinary,2,persistent blood in urine,patuloy na dugo sa ihi,padayon nga dugo sa ihi,draft
+blood_in_urine,Urinary,3,recurring blood in urine,paulit ulit na dugo sa ihi,balik balik nga dugo sa ihi,draft
+blood_in_urine,Urinary,4,new blood in urine,bagong dugo sa ihi,bag o nga dugo sa ihi,draft
+blood_in_urine,Urinary,5,mild blood in urine,banayad na dugo sa ihi,gaan nga dugo sa ihi,draft
+blood_in_urine,Urinary,6,severe blood in urine,matinding dugo sa ihi,grabe nga dugo sa ihi,draft
+blood_in_urine,Urinary,7,sudden blood in urine,biglang dugo sa ihi,kalit nga dugo sa ihi,draft
+blood_in_urine,Urinary,8,occasional blood in urine,paminsan minsang dugo sa ihi,usahay nga dugo sa ihi,draft
+blood_in_urine,Urinary,9,worsening blood in urine,lumalalang dugo sa ihi,nagrabe nga dugo sa ihi,draft
+blood_in_urine,Urinary,10,ongoing blood in urine,tuloy tuloy na dugo sa ihi,padayon nga dugo sa ihi,draft
+urinary_urgency,Urinary,1,urinary urgency,biglang kailangang umihi,kalit nga pangihi,draft
+urinary_urgency,Urinary,2,persistent urinary urgency,patuloy na biglang kailangang umihi,padayon nga kalit nga pangihi,draft
+urinary_urgency,Urinary,3,recurring urinary urgency,paulit ulit na biglang kailangang umihi,balik balik nga kalit nga pangihi,draft
+urinary_urgency,Urinary,4,new urinary urgency,bagong biglang kailangang umihi,bag o nga kalit nga pangihi,draft
+urinary_urgency,Urinary,5,mild urinary urgency,banayad na biglang kailangang umihi,gaan nga kalit nga pangihi,draft
+urinary_urgency,Urinary,6,severe urinary urgency,matinding biglang kailangang umihi,grabe nga kalit nga pangihi,draft
+urinary_urgency,Urinary,7,sudden urinary urgency,biglang biglang kailangang umihi,kalit nga kalit nga pangihi,draft
+urinary_urgency,Urinary,8,occasional urinary urgency,paminsan minsang biglang kailangang umihi,usahay nga kalit nga pangihi,draft
+urinary_urgency,Urinary,9,worsening urinary urgency,lumalalang biglang kailangang umihi,nagrabe nga kalit nga pangihi,draft
+urinary_urgency,Urinary,10,ongoing urinary urgency,tuloy tuloy na biglang kailangang umihi,padayon nga kalit nga pangihi,draft
+urinary_leakage,Urinary,1,urinary leakage,tagas ng ihi,pagtulo sa ihi,draft
+urinary_leakage,Urinary,2,persistent urinary leakage,patuloy na tagas ng ihi,padayon nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,3,recurring urinary leakage,paulit ulit na tagas ng ihi,balik balik nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,4,new urinary leakage,bagong tagas ng ihi,bag o nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,5,mild urinary leakage,banayad na tagas ng ihi,gaan nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,6,severe urinary leakage,matinding tagas ng ihi,grabe nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,7,sudden urinary leakage,biglang tagas ng ihi,kalit nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,8,occasional urinary leakage,paminsan minsang tagas ng ihi,usahay nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,9,worsening urinary leakage,lumalalang tagas ng ihi,nagrabe nga pagtulo sa ihi,draft
+urinary_leakage,Urinary,10,ongoing urinary leakage,tuloy tuloy na tagas ng ihi,padayon nga pagtulo sa ihi,draft
+toothache,Oral,1,toothache,sakit ng ngipin,sakit sa ngipon,draft
+toothache,Oral,2,persistent toothache,patuloy na sakit ng ngipin,padayon nga sakit sa ngipon,draft
+toothache,Oral,3,recurring toothache,paulit ulit na sakit ng ngipin,balik balik nga sakit sa ngipon,draft
+toothache,Oral,4,new toothache,bagong sakit ng ngipin,bag o nga sakit sa ngipon,draft
+toothache,Oral,5,mild toothache,banayad na sakit ng ngipin,gaan nga sakit sa ngipon,draft
+toothache,Oral,6,severe toothache,matinding sakit ng ngipin,grabe nga sakit sa ngipon,draft
+toothache,Oral,7,sudden toothache,biglang sakit ng ngipin,kalit nga sakit sa ngipon,draft
+toothache,Oral,8,occasional toothache,paminsan minsang sakit ng ngipin,usahay nga sakit sa ngipon,draft
+toothache,Oral,9,worsening toothache,lumalalang sakit ng ngipin,nagrabe nga sakit sa ngipon,draft
+toothache,Oral,10,ongoing toothache,tuloy tuloy na sakit ng ngipin,padayon nga sakit sa ngipon,draft
+bleeding_gums,Oral,1,bleeding gums,dumudugong gilagid,nagdugo nga lagos,draft
+bleeding_gums,Oral,2,persistent bleeding gums,patuloy na dumudugong gilagid,padayon nga nagdugo nga lagos,draft
+bleeding_gums,Oral,3,recurring bleeding gums,paulit ulit na dumudugong gilagid,balik balik nga nagdugo nga lagos,draft
+bleeding_gums,Oral,4,new bleeding gums,bagong dumudugong gilagid,bag o nga nagdugo nga lagos,draft
+bleeding_gums,Oral,5,mild bleeding gums,banayad na dumudugong gilagid,gaan nga nagdugo nga lagos,draft
+bleeding_gums,Oral,6,severe bleeding gums,matinding dumudugong gilagid,grabe nga nagdugo nga lagos,draft
+bleeding_gums,Oral,7,sudden bleeding gums,biglang dumudugong gilagid,kalit nga nagdugo nga lagos,draft
+bleeding_gums,Oral,8,occasional bleeding gums,paminsan minsang dumudugong gilagid,usahay nga nagdugo nga lagos,draft
+bleeding_gums,Oral,9,worsening bleeding gums,lumalalang dumudugong gilagid,nagrabe nga nagdugo nga lagos,draft
+bleeding_gums,Oral,10,ongoing bleeding gums,tuloy tuloy na dumudugong gilagid,padayon nga nagdugo nga lagos,draft
+dry_mouth,Oral,1,dry mouth,tuyong bibig,uga nga baba,draft
+dry_mouth,Oral,2,persistent dry mouth,patuloy na tuyong bibig,padayon nga uga nga baba,draft
+dry_mouth,Oral,3,recurring dry mouth,paulit ulit na tuyong bibig,balik balik nga uga nga baba,draft
+dry_mouth,Oral,4,new dry mouth,bagong tuyong bibig,bag o nga uga nga baba,draft
+dry_mouth,Oral,5,mild dry mouth,banayad na tuyong bibig,gaan nga uga nga baba,draft
+dry_mouth,Oral,6,severe dry mouth,matinding tuyong bibig,grabe nga uga nga baba,draft
+dry_mouth,Oral,7,sudden dry mouth,biglang tuyong bibig,kalit nga uga nga baba,draft
+dry_mouth,Oral,8,occasional dry mouth,paminsan minsang tuyong bibig,usahay nga uga nga baba,draft
+dry_mouth,Oral,9,worsening dry mouth,lumalalang tuyong bibig,nagrabe nga uga nga baba,draft
+dry_mouth,Oral,10,ongoing dry mouth,tuloy tuloy na tuyong bibig,padayon nga uga nga baba,draft
+mouth_ulcers,Oral,1,mouth ulcers,singaw,luas,draft
+mouth_ulcers,Oral,2,persistent mouth ulcers,patuloy na singaw,padayon nga luas,draft
+mouth_ulcers,Oral,3,recurring mouth ulcers,paulit ulit na singaw,balik balik nga luas,draft
+mouth_ulcers,Oral,4,new mouth ulcers,bagong singaw,bag o nga luas,draft
+mouth_ulcers,Oral,5,mild mouth ulcers,banayad na singaw,gaan nga luas,draft
+mouth_ulcers,Oral,6,severe mouth ulcers,matinding singaw,grabe nga luas,draft
+mouth_ulcers,Oral,7,sudden mouth ulcers,biglang singaw,kalit nga luas,draft
+mouth_ulcers,Oral,8,occasional mouth ulcers,paminsan minsang singaw,usahay nga luas,draft
+mouth_ulcers,Oral,9,worsening mouth ulcers,lumalalang singaw,nagrabe nga luas,draft
+mouth_ulcers,Oral,10,ongoing mouth ulcers,tuloy tuloy na singaw,padayon nga luas,draft
+bad_breath,Oral,1,bad breath,mabahong hininga,baho nga ginhawa,draft
+bad_breath,Oral,2,persistent bad breath,patuloy na mabahong hininga,padayon nga baho nga ginhawa,draft
+bad_breath,Oral,3,recurring bad breath,paulit ulit na mabahong hininga,balik balik nga baho nga ginhawa,draft
+bad_breath,Oral,4,new bad breath,bagong mabahong hininga,bag o nga baho nga ginhawa,draft
+bad_breath,Oral,5,mild bad breath,banayad na mabahong hininga,gaan nga baho nga ginhawa,draft
+bad_breath,Oral,6,severe bad breath,matinding mabahong hininga,grabe nga baho nga ginhawa,draft
+bad_breath,Oral,7,sudden bad breath,biglang mabahong hininga,kalit nga baho nga ginhawa,draft
+bad_breath,Oral,8,occasional bad breath,paminsan minsang mabahong hininga,usahay nga baho nga ginhawa,draft
+bad_breath,Oral,9,worsening bad breath,lumalalang mabahong hininga,nagrabe nga baho nga ginhawa,draft
+bad_breath,Oral,10,ongoing bad breath,tuloy tuloy na mabahong hininga,padayon nga baho nga ginhawa,draft
+severe_bleeding,Emergency,1,severe bleeding,matinding pagdurugo,grabe nga pagdugo,draft
+severe_bleeding,Emergency,2,persistent severe bleeding,patuloy na matinding pagdurugo,padayon nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,3,recurring severe bleeding,paulit ulit na matinding pagdurugo,balik balik nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,4,new severe bleeding,bagong matinding pagdurugo,bag o nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,5,mild severe bleeding,banayad na matinding pagdurugo,gaan nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,6,severe severe bleeding,matinding matinding pagdurugo,grabe nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,7,sudden severe bleeding,biglang matinding pagdurugo,kalit nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,8,occasional severe bleeding,paminsan minsang matinding pagdurugo,usahay nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,9,worsening severe bleeding,lumalalang matinding pagdurugo,nagrabe nga grabe nga pagdugo,draft
+severe_bleeding,Emergency,10,ongoing severe bleeding,tuloy tuloy na matinding pagdurugo,padayon nga grabe nga pagdugo,draft
+loss_of_consciousness,Emergency,1,loss of consciousness,pagkawala ng malay,pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,2,persistent loss of consciousness,patuloy na pagkawala ng malay,padayon nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,3,recurring loss of consciousness,paulit ulit na pagkawala ng malay,balik balik nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,4,new loss of consciousness,bagong pagkawala ng malay,bag o nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,5,mild loss of consciousness,banayad na pagkawala ng malay,gaan nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,6,severe loss of consciousness,matinding pagkawala ng malay,grabe nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,7,sudden loss of consciousness,biglang pagkawala ng malay,kalit nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,8,occasional loss of consciousness,paminsan minsang pagkawala ng malay,usahay nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,9,worsening loss of consciousness,lumalalang pagkawala ng malay,nagrabe nga pagkawala sa panimuot,draft
+loss_of_consciousness,Emergency,10,ongoing loss of consciousness,tuloy tuloy na pagkawala ng malay,padayon nga pagkawala sa panimuot,draft
+sudden_face_drooping,Emergency,1,sudden face drooping,biglang paglaylay ng mukha,kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,2,persistent sudden face drooping,patuloy na biglang paglaylay ng mukha,padayon nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,3,recurring sudden face drooping,paulit ulit na biglang paglaylay ng mukha,balik balik nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,4,new sudden face drooping,bagong biglang paglaylay ng mukha,bag o nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,5,mild sudden face drooping,banayad na biglang paglaylay ng mukha,gaan nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,6,severe sudden face drooping,matinding biglang paglaylay ng mukha,grabe nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,7,sudden sudden face drooping,biglang biglang paglaylay ng mukha,kalit nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,8,occasional sudden face drooping,paminsan minsang biglang paglaylay ng mukha,usahay nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,9,worsening sudden face drooping,lumalalang biglang paglaylay ng mukha,nagrabe nga kalit nga paglaylay sa nawong,draft
+sudden_face_drooping,Emergency,10,ongoing sudden face drooping,tuloy tuloy na biglang paglaylay ng mukha,padayon nga kalit nga paglaylay sa nawong,draft
+sudden_arm_weakness,Emergency,1,sudden arm weakness,biglang panghihina ng braso,kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,2,persistent sudden arm weakness,patuloy na biglang panghihina ng braso,padayon nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,3,recurring sudden arm weakness,paulit ulit na biglang panghihina ng braso,balik balik nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,4,new sudden arm weakness,bagong biglang panghihina ng braso,bag o nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,5,mild sudden arm weakness,banayad na biglang panghihina ng braso,gaan nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,6,severe sudden arm weakness,matinding biglang panghihina ng braso,grabe nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,7,sudden sudden arm weakness,biglang biglang panghihina ng braso,kalit nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,8,occasional sudden arm weakness,paminsan minsang biglang panghihina ng braso,usahay nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,9,worsening sudden arm weakness,lumalalang biglang panghihina ng braso,nagrabe nga kalit nga pagluya sa bukton,draft
+sudden_arm_weakness,Emergency,10,ongoing sudden arm weakness,tuloy tuloy na biglang panghihina ng braso,padayon nga kalit nga pagluya sa bukton,draft
+sudden_speech_difficulty,Emergency,1,sudden speech difficulty,biglang hirap magsalita,kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,2,persistent sudden speech difficulty,patuloy na biglang hirap magsalita,padayon nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,3,recurring sudden speech difficulty,paulit ulit na biglang hirap magsalita,balik balik nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,4,new sudden speech difficulty,bagong biglang hirap magsalita,bag o nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,5,mild sudden speech difficulty,banayad na biglang hirap magsalita,gaan nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,6,severe sudden speech difficulty,matinding biglang hirap magsalita,grabe nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,7,sudden sudden speech difficulty,biglang biglang hirap magsalita,kalit nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,8,occasional sudden speech difficulty,paminsan minsang biglang hirap magsalita,usahay nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,9,worsening sudden speech difficulty,lumalalang biglang hirap magsalita,nagrabe nga kalit nga kalisod mosulti,draft
+sudden_speech_difficulty,Emergency,10,ongoing sudden speech difficulty,tuloy tuloy na biglang hirap magsalita,padayon nga kalit nga kalisod mosulti,draft
+severe_headache,Emergency,1,severe headache,matinding sakit ng ulo,grabe nga sakit sa ulo,draft
+severe_headache,Emergency,2,persistent severe headache,patuloy na matinding sakit ng ulo,padayon nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,3,recurring severe headache,paulit ulit na matinding sakit ng ulo,balik balik nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,4,new severe headache,bagong matinding sakit ng ulo,bag o nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,5,mild severe headache,banayad na matinding sakit ng ulo,gaan nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,6,severe severe headache,matinding matinding sakit ng ulo,grabe nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,7,sudden severe headache,biglang matinding sakit ng ulo,kalit nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,8,occasional severe headache,paminsan minsang matinding sakit ng ulo,usahay nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,9,worsening severe headache,lumalalang matinding sakit ng ulo,nagrabe nga grabe nga sakit sa ulo,draft
+severe_headache,Emergency,10,ongoing severe headache,tuloy tuloy na matinding sakit ng ulo,padayon nga grabe nga sakit sa ulo,draft
+swelling,General,1,swelling,pamamaga,paghubag,draft
+swelling,General,2,persistent swelling,patuloy na pamamaga,padayon nga paghubag,draft
+swelling,General,3,recurring swelling,paulit ulit na pamamaga,balik balik nga paghubag,draft
+swelling,General,4,new swelling,bagong pamamaga,bag o nga paghubag,draft
+swelling,General,5,mild swelling,banayad na pamamaga,gaan nga paghubag,draft
+swelling,General,6,severe swelling,matinding pamamaga,grabe nga paghubag,draft
+swelling,General,7,sudden swelling,biglang pamamaga,kalit nga paghubag,draft
+swelling,General,8,occasional swelling,paminsan minsang pamamaga,usahay nga paghubag,draft
+swelling,General,9,worsening swelling,lumalalang pamamaga,nagrabe nga paghubag,draft
+swelling,General,10,ongoing swelling,tuloy tuloy na pamamaga,padayon nga paghubag,draft
+fainting,General,1,fainting,pagkahimatay,pagkuyapan,draft
+fainting,General,2,persistent fainting,patuloy na pagkahimatay,padayon nga pagkuyapan,draft
+fainting,General,3,recurring fainting,paulit ulit na pagkahimatay,balik balik nga pagkuyapan,draft
+fainting,General,4,new fainting,bagong pagkahimatay,bag o nga pagkuyapan,draft
+fainting,General,5,mild fainting,banayad na pagkahimatay,gaan nga pagkuyapan,draft
+fainting,General,6,severe fainting,matinding pagkahimatay,grabe nga pagkuyapan,draft
+fainting,General,7,sudden fainting,biglang pagkahimatay,kalit nga pagkuyapan,draft
+fainting,General,8,occasional fainting,paminsan minsang pagkahimatay,usahay nga pagkuyapan,draft
+fainting,General,9,worsening fainting,lumalalang pagkahimatay,nagrabe nga pagkuyapan,draft
+fainting,General,10,ongoing fainting,tuloy tuloy na pagkahimatay,padayon nga pagkuyapan,draft
