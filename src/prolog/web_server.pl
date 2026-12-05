@@ -9,8 +9,9 @@
 :- use_module(main).
 :- use_module(language).
 :- use_module(symptom_catalog).
+:- use_module(symptom_information).
 :- http_handler(root(api/symptoms), symptoms_handler, [method(get)]).
-symptoms_handler(_) :- symptom_rows(Rows), reply_json_dict(_{symptoms:Rows}).
+symptoms_handler(_) :- findall(Info, symptom_info(_,Info), Rows), reply_json_dict(_{symptoms:Rows}).
 
 :- dynamic frontend/1.
 
@@ -108,20 +109,8 @@ serve_js(Request) :-
 % Serve frontend pages
 static_handler(Request) :-
     frontend(Path),
-    default_frontend_page(Path, Index),
     http_reply_from_files(
         Path,
-        [indexes([Index])],
+        [indexes(['index.html'])],
         Request
-    ).
-
-% Keep the dashboard as the default as soon as its index page has content.
-% The symptom checker is the fallback while the dashboard placeholder is empty.
-default_frontend_page(Directory, Index) :-
-    directory_file_path(Directory, 'index.html', Dashboard),
-    (   exists_file(Dashboard),
-        size_file(Dashboard, Size),
-        Size > 0
-    ->  Index = 'index.html'
-    ;   Index = 'symptom-checker.html'
     ).
