@@ -47,24 +47,42 @@ const uiLanguages = {
  ceb:['Nailhang sintomas','Posibleng hinungdan','Unsay mahimo','Impormasyon sa tambal','Kanus-a mangayo og tabang','Reperensiya','Dugang pangutana','Pahimangno (Disclaimer)\nAng MediGuide naghatag lamang og impormasyon sa panglawas alang sa edukasyon. Dili kini diagnosis o reseta ug dili kapuli sa tambag sa propesyonal sa panglawas.','Pangayo dayon og medikal nga tabang.','Walay nailhang sintomas. Ihulagway ang imong gibati.','Kinatibuk-ang giya lamang; wala pay espesipikong detalye.','Tan-awa ang impormasyon']
 };
 function normalizeLang(l){return l==='bislish'?'ceb':l==='taglish'?'tl':uiLanguages[l]?l:'en';}
+function bulletText(items){return items.map(item=>'• '+item).join('\n');}
 function formatLocalized(data,lang){
  const l=normalizeLang(lang), h=uiLanguages[l], rows=data.information||[], lines=[];
  if(data.warnings?.length) lines.push(h[8]);
  if(rows.length) lines.push(h[0]+': '+rows.map(r=>r[l]).join(', '));
- for(const r of rows){const d=r.localized?.[l]; if(!d){lines.push(r[l]+'\n'+h[10]);continue;}
- lines.push(r[l]+'\n'+d.description+'\n\n'+[d.causes.join(' • '),d.self_care.join(' • '),d.medication,d.warning_signs,r.source].map((v,i)=>h[i+1]+'\n'+v).join('\n\n')+(r.guidance_type==='general'?'\n'+h[10]:''));}
+ for(const r of rows){const d=r.localized?.[l]; if(!d){lines.push(r[l]+':\n'+h[10]);continue;}
+ lines.push(r[l]+':\n'+d.description+'\n\n'+[bulletText(d.causes),bulletText(d.self_care),d.medication,d.warning_signs,r.source].map((v,i)=>h[i+1]+':\n'+v).join('\n\n')+(r.guidance_type==='general'?'\n'+h[10]:''));}
  if(!rows.length&&!data.warnings?.length) lines.push(h[9]);
- lines.push(h[7]); return lines.join('\n\n');
+ lines.push(h[7].replace('\n', ':\n')); return lines.join('\n\n');
 }
 function formatResult(data){return formatLocalized(data,document.getElementById('mediguideLanguage')?.value||'en');}
 function addLanguagePicker(anchor,callback){const select=document.createElement('select');select.id='mediguideLanguage';select.setAttribute('aria-label','Information language');for(const [v,t] of [['en','English'],['tl','Tagalog'],['ceb','Bisaya']])select.add(new Option(t,v));select.onchange=callback;anchor.parentElement.append(select);return select;}
-function renderText(element,text) {
+function appendLinkedText(element,text) {
     for (const part of text.split(/(https:\/\/medlineplus\.gov\/(?:[a-z]+\.html|ency\/article\/[0-9]+\.htm))/g)) {
         if (/^https:\/\/medlineplus\.gov\/(?:[a-z]+\.html|ency\/article\/[0-9]+\.htm)$/.test(part)) {
             const a=document.createElement('a'); a.href=part; a.textContent=part; a.target='_blank'; a.rel='noopener noreferrer'; element.append(a);
         } else element.append(document.createTextNode(part));
     }
 }
+function renderText(element,text) {
+    const labels = new Set(Object.values(uiLanguages).flatMap(h => [...h.slice(0,6), h[7].split('\n')[0]]));
+    const names = new Set(symptomWords.flatMap(row => row.slice(1)));
+    text.split('\n').forEach((line,i) => {
+        if(i) element.append(document.createTextNode('\n'));
+        const colon = line.indexOf(':');
+        const label = colon >= 0 ? line.slice(0,colon) : '';
+        if(labels.has(label) || (names.has(label) && colon === line.length-1)) {
+            const strong = document.createElement('strong');
+            strong.className = 'response-heading';
+            strong.textContent = label + ':';
+            element.append(strong);
+            appendLinkedText(element,line.slice(colon+1));
+        } else appendLinkedText(element,line);
+    });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
     const form = document.getElementById("chatForm");
     const input = document.getElementById("userInput");
@@ -193,12 +211,16 @@ document.addEventListener('DOMContentLoaded', async () => {
                     const names=element('p',`Tagalog: ${s.tl} • Bisaya: ${s.ceb}`);
                     const detail=element('div',''); detail.className='library-detail-content';
                     detail.append(element('p',d?.description||h[10]));
-                    for(const [label,value] of (d?[[h[1],d.causes.join(' • ')],[h[2],d.self_care.join(' • ')],[h[3],d.medication],[h[4],d.warning_signs]]:[])) detail.append(element('h3',label),element('p',value));
-                    const link=element('a',h[5]); link.href=s.source; link.target='_blank'; link.rel='noopener noreferrer'; detail.append(link,element('p',h[7]));
+                    for(const [label,value] of (d?[[h[1],d.causes],[h[2],d.self_care],[h[3],d.medication],[h[4],d.warning_signs]]:[])) {
+                        detail.append(element('h3',label+':'));
+                        if(Array.isArray(value)){const list=element('ul',''); list.className='medical-bullet-list'; for(const item of value) list.append(element('li',item)); detail.append(list);}
+                        else detail.append(element('p',value));
+                    }
+                    const link=element('a',h[5]); link.href=s.source; link.target='_blank'; link.rel='noopener noreferrer'; link.textContent=s.source; const [disclaimer,...body]=h[7].split('\n'); detail.append(element('h3',h[5]+':'),link,element('h3',disclaimer+':'),element('p',body.join('\n')));
                     const view=element('button',h[11]); view.type='button'; view.className='library-view-button'; view.setAttribute('aria-haspopup','dialog');
                     view.onclick=()=>{
                         const closeLabel=({en:'Close',tl:'Isara',ceb:'Isira'})[l]||'Close';
-                        libraryDialog.querySelector('#library-modal-title').textContent=s[l];
+                        libraryDialog.querySelector('#library-modal-title').textContent=s[l]+':';
                         libraryDialog.querySelector('#library-modal-category').textContent=s.category;
                         libraryDialog.querySelector('.symptom-modal-x').setAttribute('aria-label',closeLabel);
                         libraryDialog.querySelector('.symptom-modal-done').textContent=closeLabel;

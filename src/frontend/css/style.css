@@ -249,7 +249,7 @@ body {
 }
 .page-warning strong { color: var(--navy); }
 .page-disclaimer { padding: 13px 15px 18px; }
-.about-page { max-width: 1050px; width: 100%; margin: 0 auto; }
+.about-page { max-width: none; width: 100%; margin: 0; }
 .about-card { margin: 0 auto 16px; max-width: 850px; }
 .disclaimer-card { margin: 0 auto; max-width: 850px; background: #fffdf9; border-color: #eee5d8; scroll-margin-top: 15px; }
 .disclaimer-title { display: flex; align-items: center; gap: 12px; margin-bottom: 13px; }
@@ -460,3 +460,39 @@ body{background:var(--page);color:var(--text);}
 .library-detail-content a{color:#a9ceff;text-decoration:underline;}
 .library-detail-content p:last-child{margin:18px 0 0;padding:14px;background:#332b20;border:1px solid #705735;border-radius:8px;color:#f5d9a5;}
 .library-info-modal #library-modal-title{text-transform:capitalize;}
+
+/* Vertical medical information lists */
+.library-detail-content .medical-bullet-list { margin: 8px 0 16px; padding-inline-start: 1.5rem; list-style: disc; color: inherit; }
+.library-detail-content .medical-bullet-list li { margin: 5px 0; line-height: 1.65; }
+.library-detail-content .medical-bullet-list li::marker { color: #5eead4; }
+
+.response-heading { font-weight: 700; color: #99e6db; }
+.library-modal-content h3 { color: #99e6db; font-weight: 700; }
+
+/* Consistent dark scrollbars across navigation, pages and dialogs */
+:root { color-scheme: dark; }
+* { scrollbar-width: thin; scrollbar-color: #536780 transparent; }
+.sidebar { min-height: 0; overflow-x: hidden; overflow-y: auto; padding-block: 20px; }
+.sidebar .brand { margin-bottom: 24px; }
+.sidebar .side-nav { gap: 5px; margin-top: 16px; }
+.sidebar .side-link { padding-block: 11px; }
+.sidebar .sidebar-label { margin-top: 22px; }
+.sidebar .sidebar-bottom { padding-top: 14px; }
+.sidebar > * { flex-shrink: 0; }
+@supports selector(::-webkit-scrollbar) {
+  * { scrollbar-width: auto; scrollbar-color: auto; }
+  *::-webkit-scrollbar { width: 6px; height: 6px; }
+  *::-webkit-scrollbar-track { background: transparent; }
+  *::-webkit-scrollbar-thumb { background: #536780; border-radius: 10px; }
+  *::-webkit-scrollbar-thumb:hover { background: #8196ae; }
+  *::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+  *::-webkit-scrollbar-corner { background: transparent; }
+}
+
+/* Align About page scroll container with all other pages. */
+.info-page.about-page { width: 100%; max-width: none; margin: 0; box-sizing: border-box; min-width: 0; }
+
+/* Hide header status indicators on all MediGuide pages. */
+.chat-header .online-status {
+    display: none !important;
+}
