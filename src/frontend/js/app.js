@@ -22,15 +22,13 @@ function detectLanguage(text) {
  return 'en';
 }
 function uncoveredGuidance(data,lang){
- if(data.warnings.length) return '';
- const covered=new Set(data.results.flatMap(r=>r.matches));
- const missing=(data.recognized||[]).filter(r=>!covered.has(r.id));
- if(!missing.length) return '';
  const b=lang==='ceb'||lang==='bislish', t=lang==='tl'||lang==='taglish';
- const names=missing.map(r=>b?r.ceb:t?r.tl:r.en).join(', ');
- if(b) return `Bahin sa: ${names}\nNailhan kini nga sintomas, apan daghang posibleng hinungdan ug kulang ang detalye aron mahibaloan ang hinungdan.\nUnsay mahimo: Isulti sa healthcare professional kung kanus-a nagsugod, unsa kagrabe ug unsay kauban nga sintomas. Ayaw pagpili og tambal base lang niini. Kung kalit o grabe, pangayo dayon og medikal nga tabang.\nKanus-a nagsugod ug nagkagrabe ba?`;
- if(t) return `Tungkol sa: ${names}\nNakilala ang sintomas, ngunit maraming posibleng sanhi at kulang ang impormasyon para matukoy ang dahilan.\nAno ang gagawin: Sabihin sa healthcare professional kung kailan nagsimula, gaano kalubha at ano ang kasamang sintomas. Huwag pumili ng gamot batay lamang dito. Kung biglaan o malubha, humingi agad ng medikal na tulong.\nKailan nagsimula at lumalala ba?`;
- return `About: ${names}\nThese symptoms are recognized, but can have many causes. There is not enough information to identify a cause.\nWhat to do: Tell a healthcare professional when they started, their severity and any accompanying symptoms. Do not choose medication based on symptom matching alone. Seek urgent medical help for sudden or severe symptoms.\nWhen did they start, and are they getting worse?`;
+ return (data.information||[]).map(r=>{
+ const title=b?r.ceb:t?r.tl:r.en;
+ const labels=b?['Posibleng hinungdan','Unsay mahimo','Impormasyon sa tambal','Kanus-a mangayo og tabang','Reperensiya','Follow-up']:t?['Mga posibleng sanhi','Ano ang maaaring gawin','Impormasyon sa gamot','Kailan hihingi ng tulong','Sanggunian','Follow-up']:['Possible contributing factors','What you can do','Medication information','When to seek care','Reference','Follow-up'];
+ const values=[r.causes.join(' • '),r.self_care.join(' • '),r.medication,r.warning_signs,r.source,r.follow_up];
+ return `${title}\n${r.description}\n\n`+labels.map((l,i)=>l+'\n'+values[i]).join('\n\n')+'\n\nDraft educational information — not clinically reviewed.'+(b||t?' Detailed guidance is currently in English.':'');
+ }).join('\n\n');
 }
 function formatLocalized(data,lang){
  if (!data.accepted.length && !data.warnings.length && !data.results.length) {
@@ -46,10 +44,10 @@ function formatLocalized(data,lang){
  if(data.warnings.length) lines.push((b?'EMERGENCY: Pangayo dayon og emergency medical help. Tawag sa lokal nga emergency number.':'EMERGENCY: Humingi agad ng emergency medical help. Tumawag sa lokal na emergency number.')+'\n'+data.warnings.map(w=>name(w.symptom)).join(', '));
  if(data.accepted.length) lines.push((mixed?'Recognized symptoms: ':b?'Nailhang sintomas: ':'Nakilalang sintomas: ')+data.accepted.map(name).join(', '));
  if(data.unknown.length||data.invalid_count) lines.push(b?'Adunay input nga wala mailhi.':'May input na hindi nakilala.');
- for(const r of data.results){const a=translations[r.id]?.[i];if(!a)continue; lines.push((mixed?r.title:a[0])+'\n'+a[1]+'\n\n'+h[0]+'\n• '+a[2].split('|').join('\n• ')+'\n\n'+h[1]+'\n• '+a[3].split('|').join('\n• ')+'\n\n'+h[2]+'\n'+a[4]+'\n\n'+h[3]+'\n'+a[5]+'\n\n'+h[4]+': '+r.source);}
+ for(const r of (data.information?.length?[]:data.results)){const a=translations[r.id]?.[i];if(!a)continue; lines.push((mixed?r.title:a[0])+'\n'+a[1]+'\n\n'+h[0]+'\n• '+a[2].split('|').join('\n• ')+'\n\n'+h[1]+'\n• '+a[3].split('|').join('\n• ')+'\n\n'+h[2]+'\n'+a[4]+'\n\n'+h[3]+'\n'+a[5]+'\n\n'+h[4]+': '+r.source);}
  if(uncoveredGuidance(data,lang)) lines.push(uncoveredGuidance(data,lang));
  if(!data.results.length&&!data.warnings.length&&!uncoveredGuidance(data,lang)) lines.push(b?'Walay katugbang nga health topic. Dili kini pasabot nga walay problema. Pakonsulta kung nabalaka ka.':'Walang katugmang health topic. Hindi ibig sabihin nito na walang problema. Kumonsulta kung nag-aalala ka.');
- if(data.results.length&&translations[data.results[0].id]) lines.push(translations[data.results[0].id][i][6]+' '+(b?'Iapil pag-usab ang sintomas sa imong tubag; walay conversation memory kini.':'Isama ulit ang sintomas sa sagot; walang conversation memory ang system.'));
+ if(!data.information?.length&&data.results.length&&translations[data.results[0].id]) lines.push(translations[data.results[0].id][i][6]+' '+(b?'Iapil pag-usab ang sintomas sa imong tubag; walay conversation memory kini.':'Isama ulit ang sintomas sa sagot; walang conversation memory ang system.'));
  lines.push(b?'Impormasyon para sa edukasyon lamang. Dili diagnosis o reseta. Pakonsulta sa kwalipikadong healthcare professional.':'Impormasyong pang-edukasyon lamang. Hindi diagnosis o reseta. Kumonsulta sa kwalipikadong healthcare professional.');
  return lines.join('\n\n');
 }
@@ -59,16 +57,16 @@ function formatResult(data) {
     if (data.unknown.length) lines.push('Unrecognized labels: ' + data.unknown.join(', '));
     if (data.invalid_count) lines.push('Some entries were invalid.');
     if (data.accepted.length) lines.push('Recognized terms: ' + data.accepted.join(', ').replaceAll('_',' '));
-    for (const r of data.results) lines.push(r.title + '\n' + r.description + '\n\nPossible contributing factors\n• ' + r.causes.join('\n• ') + '\n\nWhat you can do\n• ' + r.self_care.join('\n• ') + '\n\nMedication information\n' + r.medication + '\n\nWhen to seek care\n' + r.warning_signs + '\n\nReference: ' + r.source);
+    for (const r of (data.information?.length?[]:data.results)) lines.push(r.title + '\n' + r.description + '\n\nPossible contributing factors\n• ' + r.causes.join('\n• ') + '\n\nWhat you can do\n• ' + r.self_care.join('\n• ') + '\n\nMedication information\n' + r.medication + '\n\nWhen to seek care\n' + r.warning_signs + '\n\nReference: ' + r.source);
     if(uncoveredGuidance(data,'en')) lines.push(uncoveredGuidance(data,'en'));
     if (!data.results.length && !data.warnings.length && !uncoveredGuidance(data,'en')) lines.push('No matching educational topic is available. Recognition does not establish a diagnosis. Ask a healthcare professional if you are concerned.');
-    if (data.results.length) lines.push(data.results[0].follow_up + ' Include the symptom again in your reply; this prototype does not remember medical history.');
+    if (!data.information?.length && data.results.length) lines.push(data.results[0].follow_up + ' Include the symptom again in your reply; this prototype does not remember medical history.');
     lines.push(data.disclaimer);
     return lines.join('\n\n');
 }
 function renderText(element,text) {
-    for (const part of text.split(/(https:\/\/medlineplus\.gov\/[a-z]+\.html)/g)) {
-        if (/^https:\/\/medlineplus\.gov\/[a-z]+\.html$/.test(part)) {
+    for (const part of text.split(/(https:\/\/medlineplus\.gov\/(?:[a-z]+\.html|ency\/article\/[0-9]+\.htm))/g)) {
+        if (/^https:\/\/medlineplus\.gov\/(?:[a-z]+\.html|ency\/article\/[0-9]+\.htm)$/.test(part)) {
             const a=document.createElement('a'); a.href=part; a.textContent=part; a.target='_blank'; a.rel='noopener noreferrer'; element.append(a);
         } else element.append(document.createTextNode(part));
     }
@@ -191,14 +189,9 @@ document.addEventListener('DOMContentLoaded', async () => {
                     const heading=element('h2',s.en.charAt(0).toUpperCase()+s.en.slice(1));
                     const names=element('p',`Tagalog: ${s.tl} • Bisaya: ${s.ceb}`);
                     const detail=element('details',''); detail.append(element('summary','View information'));
-                    const related=topics.filter(t=>t.symptoms.includes(s.id));
-                    if (related.length) for (const t of related) {
-                        detail.append(element('h3',t.title),element('p',t.description),element('h3','General care'),element('p',t.self_care.join(' • ')),element('h3','Warning signs'),element('p',t.warning_signs));
-                        const link=element('a','Read medical reference'); link.href=t.source; link.target='_blank'; link.rel='noopener noreferrer'; detail.append(link);
-                    } else {
-                        detail.append(element('p','This symptom is listed in the shared catalog. A symptom-specific medical article has not yet been reviewed or added.'),element('p','For persistent, worsening or concerning symptoms, consult a healthcare professional. Seek emergency help for severe or sudden symptoms such as difficulty breathing or new weakness.'));
-                        const link=element('a','Search MedlinePlus'); link.href='https://medlineplus.gov/search/?query='+encodeURIComponent(s.en); link.target='_blank'; link.rel='noopener noreferrer'; detail.append(link);
-                    }
+                    detail.append(element('p',s.description),element('p','Draft educational entry — not clinically reviewed.'));
+                    for(const [label,value] of [['Possible contributing factors',s.causes.join(' • ')],['What you can do',s.self_care.join(' • ')],['Medication information',s.medication],['When to seek care',s.warning_signs],['Follow-up',s.follow_up]]) detail.append(element('h3',label),element('p',value));
+                    const link=element('a','Medical reference / search'); link.href=s.source; link.target='_blank'; link.rel='noopener noreferrer'; detail.append(link);
                     card.append(label,heading,names,detail); library.append(card);
                 }
             }
