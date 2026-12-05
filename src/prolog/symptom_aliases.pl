@@ -1,4 +1,10 @@
-:- module(symptom_aliases, [catalog_alias/3]).
+ :- module(symptom_aliases, [catalog_alias/3]).
+:- use_module(library(csv)).
+:- dynamic vocabulary_alias/3.
+:- discontiguous catalog_alias/3.
+:- prolog_load_context(directory,D), directory_file_path(D,'../../symptom_vocabulary.csv',P), setup_call_cleanup(open(P,read,Stream,[encoding(utf8)]),csv_read_stream(Stream,[_|Rows],[arity(7),convert(false)]),close(Stream)), forall(member(row(I,_,_,E,T,B,_),Rows),(assertz(vocabulary_alias(I,en,E)),assertz(vocabulary_alias(I,tl,T)),assertz(vocabulary_alias(I,ceb,B)))).
+catalog_alias(I,L,P) :- vocabulary_alias(I,L,P).
+
 catalog_alias(abdominal_pain,ceb,'bag o nga sakit sa tiyan').
 catalog_alias(abdominal_pain,ceb,'balik balik nga sakit sa tiyan').
 catalog_alias(abdominal_pain,ceb,'gaan nga sakit sa tiyan').
