@@ -1,76 +1,86 @@
-# MediGuide – Health Information System
 
-MediGuide is an educational, rule-based health information system for the IT 405 Logic Programming course at Southern Leyte State University – San Juan Campus. It recognizes symptom labels and selected English, Tagalog, and Cebuano descriptions, then shows related health information. It does not diagnose, prescribe, or replace professional care.
+# MediGuide: A Simple Health Information System
 
-## Requirements
+## Project Overview
 
-- Windows 10 or later
-- SWI-Prolog 8.4 or later, with `swipl` available on `PATH` or installed in the standard Program Files folder
-- A modern browser
+MediGuide is a rule-based health information system
+developed for IT 405 - Logic Programming.
 
-The application uses SWI-Prolog's bundled HTTP libraries. It has no Node.js or third-party Prolog package requirement.
+The system uses SWI-Prolog to evaluate selected symptoms,
+identify relevant health information, and recognize
+predefined urgent warning signs.
 
-## Install and run
+## Proposed Features
 
-1. Install SWI-Prolog. `start.bat` searches `PATH` and the standard Program Files installation folders.
-2. Clone or download this repository.
-3. Double-click `start.bat`, or run the following from the repository root:
+- Dashboard
+- Symptom Checker
+- Health Information Results
+- Health Library
+- Health Tips
+- Emergency Warnings
+- About MediGuide
 
-   ```bat
-   swipl -q -s src/prolog/web_server.pl -g "web_server:start,thread_get_message(_)" -t halt
-   ```
+## Technology Stack
 
-4. Open <http://localhost:8080/>. The server uses the dashboard in `index.html` when it has content and falls back to the symptom checker while that page is empty. Use Ctrl+C in the server window to stop it.
+- SWI-Prolog
+- HTML
+- CSS
+- JavaScript
+- SWI-Prolog HTTP Server
+- Git and GitHub
 
-The server listens on `127.0.0.1` only. If port 8080 is occupied, start it from the Prolog prompt with a different port:
+## Project Status
 
-```prolog
-?- use_module('src/prolog/web_server.pl').
-?- web_server:start(8081).
+Currently under development.
+
+## Disclaimer
+
+MediGuide is intended for educational and informational
+purposes only. It does not provide medical diagnosis,
+prescribe medication, or replace professional medical care.
+
+## Group Members
+
+- To be updated
+
+## Academic Information
+
+Southern Leyte State University - San Juan Campus
+
+IT 405 - Logic Programming Final Project
+
+## Run locally
+Install SWI-Prolog, then open a terminal in the project root:
+
+```sh
+swipl -s src/prolog/web_server.pl
 ```
 
-Then open `http://localhost:8081/` and stop it with `web_server:stop(8081).`.
+At the Prolog prompt enter `start.` and leave the terminal open. Browse to http://localhost:8080/index.html (or http://127.0.0.1:8080/index.html). Use short English symptom phrases, such as I have a headache and fever, or comma-separated labels. Phrase matching is limited: negation, context, and follow-up answers are not interpreted reliably. Each message is independent. The library uses a small illustrative Prolog fact catalog with MedlinePlus reference links; no clinical validation or live source verification has been performed. Do not use for medical decisions. The emergency list is limited and does not rule out emergencies. No separate dataset is needed.
 
-## API
+Run tests from the project root:
 
-- `GET /api/symptoms` returns `{ "symptoms": [...] }` from the shared English, Tagalog, and Cebuano catalog.
-- `GET /api/catalog` returns `{ "topics": [...] }` with health-library guidance.
-- `POST /api/analyze` accepts either `{ "text": "I have a headache" }` or `{ "symptoms": ["headache", "fever"] }`.
-
-Analysis responses include `recognized`, `status`, `accepted`, `unknown`, `invalid_count`, `duplicates`, `warnings`, `results`, and `disclaimer`. Natural-language text is limited to 2,000 characters; symptom arrays are limited to 50 entries. Emergency signs produce warnings and suppress ordinary topic results. Empty, unknown, and invalid symptom labels are represented in the response status and validation fields.
-
-## Architecture
-
-The browser pages and assets are served from `src/frontend/`. `web_server.pl` defines HTTP routes and delegates symptom text to `language.pl`. `main.pl` composes the knowledge base, validation, emergency checks, catalog, and rules modules into the analysis and library API. The knowledge base and symptom catalog provide facts; the rules module ranks topic matches. Tests are in `tests/` and use SWI-Prolog's PlUnit framework.
-
-```text
-Browser → web_server.pl → main.pl
-                         ├─ language.pl / symptom_catalog.pl
-                         ├─ validation.pl / emergency.pl
-                         └─ knowledge_base.pl → rules.pl
+```sh
+swipl -s tests/mediguide_tests.pl -s tests/validation_emergency_tests.pl -g run_tests -t halt
 ```
 
-## Run automated tests
+## Updated educational guidance
+Six topic records include possible contributing factors, self-care, medication reference information (not prescriptions or dosing), warning signs, and follow-up prompts. Clinical review is required.
 
-From the repository root:
+## Multilingual vocabulary update
+100 base symptom concepts, 1,000 draft vocabulary/context rows (10 per concept), not 1,000 distinct clinical symptoms. CSV is a review aid; Prolog facts contain the base labels, and phrase matching recognizes them within longer wording. Qualifiers are not clinically interpreted. English, Tagalog and Cebuano input supported for listed terms; output remains English. Translations are draft and need native-speaker and clinical review. Existing six health topics retained; unmatched recognized concepts do not imply safety. Negation, timing, and severity are not reliably understood. Not for clinical use.
 
-```bat
-swipl -q -s tests/mediguide_tests.pl -g run_tests -t halt
-swipl -q -s tests/validation_emergency_tests.pl -g run_tests -t halt
-swipl -q -s tests/language_flexible_tests.pl -g run_tests -t halt
-swipl -q -s tests/catalog_coverage_tests.pl -g run_tests -t halt
-swipl -q -s tests/main_system_tests.pl -g run_tests -t halt
-swipl -q -s tests/server_integration_tests.pl -g run_tests -t halt
-```
+### Language-matched chat replies
+The browser detects English, Tagalog, Cebuano and mixed English/Tagalog or English/Cebuano using vocabulary and marker heuristics. Six existing educational topics have localized templates. Mixed replies use English headings and symptom names with localized explanatory text. Ambiguous input defaults to English; this is not a general translator. Translations and medical content require review. No conversation memory or new medical topics are added.
 
-The integration suite starts a local HTTP server on port 18080. Close any other process using that port before running it.
+### Flexible chat recognition
+Common Cebuano, Tagalog and English aliases, case and punctuation normalization, and selected spelling mistakes are supported. Unclear input prompts for clarification. Negation handling is limited to local patterns; the system is not a clinical triage tool. No unrestricted fuzzy medical matching is used.
 
-## Educational and safety note
+## Catalog-wide chat update
+All 100 checker concepts share a multilingual alias catalog. 1,000 vocabulary rows are variants, not distinct symptoms. Six topics have detailed guidance; all other recognized concepts receive conservative general guidance, not a diagnosis or drug recommendation. Draft translations and rules require clinical review. Run coverage tests: `swipl -s tests/catalog_coverage_tests.pl -g run_tests -t halt`.
 
-Matches are educational topic associations, not diagnoses or estimates of likelihood. The symptom catalog and emergency warnings are illustrative and not exhaustive. For severe or sudden symptoms, seek emergency help; for personal health concerns, consult a qualified healthcare professional.
+## Expanded catalog
+1,000 selectable entries: 100 original concepts plus 900 localized descriptors (30 paired body sites, two sides, 15 manifestations). These are not 1,000 independent clinical concepts. Translations are draft. Existing detailed topics remain limited; other entries receive generic guidance, not diagnoses or medication recommendations. Emergency coverage is non-exhaustive. Clinical and language review required. CSV: symptom_catalog_1000.csv.
 
-## Course information
-
-- Course: IT 405 – Logic Programming
-- Institution: Southern Leyte State University
-- Campus: San Juan Campus
+## Shared Health Library
+The library and checker both load `/api/symptoms` dynamically. The library paginates 24 entries, supports multilingual search and category filters, and displays existing educational articles where linked. Other entries are catalog records with a clearly labeled article gap and a MedlinePlus search link. No new clinical guidance was validated.
