@@ -21,49 +21,43 @@ function detectLanguage(text) {
  if(tg>=2) return e>=2?'taglish':'tl';
  return 'en';
 }
-function uncoveredGuidance(data,lang){
+function englishDetailedGuidance(data,lang){
  const b=lang==='ceb'||lang==='bislish', t=lang==='tl'||lang==='taglish';
  return (data.information||[]).map(r=>{
  const title=b?r.ceb:t?r.tl:r.en;
- const labels=b?['Posibleng hinungdan','Unsay mahimo','Impormasyon sa tambal','Kanus-a mangayo og tabang','Reperensiya','Follow-up']:t?['Mga posibleng sanhi','Ano ang maaaring gawin','Impormasyon sa gamot','Kailan hihingi ng tulong','Sanggunian','Follow-up']:['Possible contributing factors','What you can do','Medication information','When to seek care','Reference','Follow-up'];
- const values=[r.causes.join(' • '),r.self_care.join(' • '),r.medication,r.warning_signs,r.source,r.follow_up];
+ const labels=b?['Posibleng hinungdan','Unsay mahimo','Impormasyon sa tambal','Kanus-a mangayo og tabang','Reperensiya']:t?['Mga posibleng sanhi','Ano ang maaaring gawin','Impormasyon sa gamot','Kailan hihingi ng tulong','Sanggunian']:['Possible contributing factors','What you can do','Medication information','When to seek care','Reference'];
+ const values=[r.causes.join(' • '),r.self_care.join(' • '),r.medication,r.warning_signs,r.source];
  return `${title}\n${r.description}\n\n`+labels.map((l,i)=>l+'\n'+values[i]).join('\n\n')+'\n\nDraft educational information — not clinically reviewed.'+(b||t?' Detailed guidance is currently in English.':'');
  }).join('\n\n');
 }
+function uncoveredGuidance(data,lang){
+ if(data.warnings.length) return '';
+ const covered=new Set(data.results.filter(r=>translations[r.id]?.[lang==='ceb'||lang==='bislish'?1:0]).flatMap(r=>r.matches));
+ const missing=(data.recognized||[]).filter(r=>!covered.has(r.id));
+ if(!missing.length) return '';
+ const b=lang==='ceb'||lang==='bislish', t=lang==='tl'||lang==='taglish';
+ const names=missing.map(r=>b?r.ceb:t?r.tl:r.en).join(', ');
+ if(b) return `Bahin sa: ${names}\nNailhan kini nga sintomas, apan daghang posibleng hinungdan ug kulang ang detalye aron mahibaloan ang hinungdan.\nUnsay mahimo: Isulti sa healthcare professional kung kanus-a nagsugod, unsa kagrabe ug unsay kauban nga sintomas. Ayaw pagpili og tambal base lang niini. Kung kalit o grabe, pangayo dayon og medikal nga tabang.\nKanus-a nagsugod ug nagkagrabe ba?`;
+ if(t) return `Tungkol sa: ${names}\nNakilala ang sintomas, ngunit maraming posibleng sanhi at kulang ang impormasyon para matukoy ang dahilan.\nAno ang gagawin: Sabihin sa healthcare professional kung kailan nagsimula, gaano kalubha at ano ang kasamang sintomas. Huwag pumili ng gamot batay lamang dito. Kung biglaan o malubha, humingi agad ng medikal na tulong.\nKailan nagsimula at lumalala ba?`;
+ return `About: ${names}\nThese symptoms are recognized, but can have many causes. There is not enough information to identify a cause.\nWhat to do: Tell a healthcare professional when they started, their severity and any accompanying symptoms. Do not choose medication based on symptom matching alone. Seek urgent medical help for sudden or severe symptoms.\nWhen did they start, and are they getting worse?`;
+}
+const uiLanguages = {
+ en:['Recognized symptoms','Possible causes','What you can do','Medication information','When to seek care','Reference','Follow-up','Disclaimer\nMediGuide provides educational health information only. It does not provide a medical diagnosis or prescription and is not a substitute for professional medical advice.','Seek urgent medical help now.','No recognized symptom. Please describe what you feel.','General guidance only; specific details are not yet documented.','View information'],
+ tl:['Nakilalang sintomas','Mga posibleng sanhi','Ano ang maaaring gawin','Impormasyon sa gamot','Kailan hihingi ng tulong','Sanggunian','Karagdagang tanong','Paunawa (Disclaimer)\nAng MediGuide ay nagbibigay lamang ng impormasyong pangkalusugan para sa edukasyon. Hindi ito nagbibigay ng diagnosis o reseta at hindi kapalit ng payo ng propesyonal sa kalusugan.','Humingi agad ng medikal na tulong.','Walang nakilalang sintomas. Ilarawan ang nararamdaman mo.','Pangkalahatang gabay lamang; wala pang tiyak na detalye.','Tingnan ang impormasyon'],
+ ceb:['Nailhang sintomas','Posibleng hinungdan','Unsay mahimo','Impormasyon sa tambal','Kanus-a mangayo og tabang','Reperensiya','Dugang pangutana','Pahimangno (Disclaimer)\nAng MediGuide naghatag lamang og impormasyon sa panglawas alang sa edukasyon. Dili kini diagnosis o reseta ug dili kapuli sa tambag sa propesyonal sa panglawas.','Pangayo dayon og medikal nga tabang.','Walay nailhang sintomas. Ihulagway ang imong gibati.','Kinatibuk-ang giya lamang; wala pay espesipikong detalye.','Tan-awa ang impormasyon']
+};
+function normalizeLang(l){return l==='bislish'?'ceb':l==='taglish'?'tl':uiLanguages[l]?l:'en';}
 function formatLocalized(data,lang){
- if (!data.accepted.length && !data.warnings.length && !data.results.length) {
-   const prompts={en:'Can you describe what you are feeling and where it hurts? For example, headache, fever or dizziness. If symptoms are severe or sudden, seek urgent medical help.',tl:'Ano ang nararamdaman mo at saan masakit? Halimbawa, sakit ng ulo, lagnat o pagkahilo. Kung biglaan o malubha, humingi agad ng medikal na tulong.',ceb:'Unsay imong gibati ug asa dapit ang sakit? Pananglitan, labad sa ulo, hilanat o pagkalipong. Kung kalit o grabe, pangayo dayon og medikal nga tabang.',taglish:'Can you describe kung ano ang nararamdaman mo at saan masakit? Kung severe o biglaan, seek urgent medical help.',bislish:'Can you describe unsay imong gibati ug asa dapit ang sakit? Kung severe o kalit, seek urgent medical help.'};
-   return prompts[lang] || prompts.en;
- }
- if(lang==='en') return formatResult(data);
- const b=lang==='ceb'||lang==='bislish', mixed=lang==='taglish'||lang==='bislish', i=b?1:0;
- const labels=b?['Posibleng hinungdan','Unsay mahimo','Impormasyon sa tambal','Kanus-a mangayo og tabang','Reperensiya']:['Mga posibleng sanhi','Ano ang maaaring gawin','Impormasyon sa gamot','Kailan hihingi ng tulong','Sanggunian'];
- const h=mixed?['Possible causes','What you can do','Medication information','When to seek care','Reference']:labels;
- const name=id=>{const r=symptomWords.find(x=>x[0]===id);return r?(mixed?r[1]:r[b?3:2]):id.replaceAll('_',' ');};
- const lines=[];
- if(data.warnings.length) lines.push((b?'EMERGENCY: Pangayo dayon og emergency medical help. Tawag sa lokal nga emergency number.':'EMERGENCY: Humingi agad ng emergency medical help. Tumawag sa lokal na emergency number.')+'\n'+data.warnings.map(w=>name(w.symptom)).join(', '));
- if(data.accepted.length) lines.push((mixed?'Recognized symptoms: ':b?'Nailhang sintomas: ':'Nakilalang sintomas: ')+data.accepted.map(name).join(', '));
- if(data.unknown.length||data.invalid_count) lines.push(b?'Adunay input nga wala mailhi.':'May input na hindi nakilala.');
- for(const r of (data.information?.length?[]:data.results)){const a=translations[r.id]?.[i];if(!a)continue; lines.push((mixed?r.title:a[0])+'\n'+a[1]+'\n\n'+h[0]+'\n• '+a[2].split('|').join('\n• ')+'\n\n'+h[1]+'\n• '+a[3].split('|').join('\n• ')+'\n\n'+h[2]+'\n'+a[4]+'\n\n'+h[3]+'\n'+a[5]+'\n\n'+h[4]+': '+r.source);}
- if(uncoveredGuidance(data,lang)) lines.push(uncoveredGuidance(data,lang));
- if(!data.results.length&&!data.warnings.length&&!uncoveredGuidance(data,lang)) lines.push(b?'Walay katugbang nga health topic. Dili kini pasabot nga walay problema. Pakonsulta kung nabalaka ka.':'Walang katugmang health topic. Hindi ibig sabihin nito na walang problema. Kumonsulta kung nag-aalala ka.');
- if(!data.information?.length&&data.results.length&&translations[data.results[0].id]) lines.push(translations[data.results[0].id][i][6]+' '+(b?'Iapil pag-usab ang sintomas sa imong tubag; walay conversation memory kini.':'Isama ulit ang sintomas sa sagot; walang conversation memory ang system.'));
- lines.push(b?'Impormasyon para sa edukasyon lamang. Dili diagnosis o reseta. Pakonsulta sa kwalipikadong healthcare professional.':'Impormasyong pang-edukasyon lamang. Hindi diagnosis o reseta. Kumonsulta sa kwalipikadong healthcare professional.');
- return lines.join('\n\n');
+ const l=normalizeLang(lang), h=uiLanguages[l], rows=data.information||[], lines=[];
+ if(data.warnings?.length) lines.push(h[8]);
+ if(rows.length) lines.push(h[0]+': '+rows.map(r=>r[l]).join(', '));
+ for(const r of rows){const d=r.localized?.[l]; if(!d){lines.push(r[l]+'\n'+h[10]);continue;}
+ lines.push(r[l]+'\n'+d.description+'\n\n'+[d.causes.join(' • '),d.self_care.join(' • '),d.medication,d.warning_signs,r.source].map((v,i)=>h[i+1]+'\n'+v).join('\n\n')+(r.guidance_type==='general'?'\n'+h[10]:''));}
+ if(!rows.length&&!data.warnings?.length) lines.push(h[9]);
+ lines.push(h[7]); return lines.join('\n\n');
 }
-function formatResult(data) {
-    const lines = [];
-    for (const w of data.warnings) lines.push('URGENT: ' + w.message + ' ' + w.action);
-    if (data.unknown.length) lines.push('Unrecognized labels: ' + data.unknown.join(', '));
-    if (data.invalid_count) lines.push('Some entries were invalid.');
-    if (data.accepted.length) lines.push('Recognized terms: ' + data.accepted.join(', ').replaceAll('_',' '));
-    for (const r of (data.information?.length?[]:data.results)) lines.push(r.title + '\n' + r.description + '\n\nPossible contributing factors\n• ' + r.causes.join('\n• ') + '\n\nWhat you can do\n• ' + r.self_care.join('\n• ') + '\n\nMedication information\n' + r.medication + '\n\nWhen to seek care\n' + r.warning_signs + '\n\nReference: ' + r.source);
-    if(uncoveredGuidance(data,'en')) lines.push(uncoveredGuidance(data,'en'));
-    if (!data.results.length && !data.warnings.length && !uncoveredGuidance(data,'en')) lines.push('No matching educational topic is available. Recognition does not establish a diagnosis. Ask a healthcare professional if you are concerned.');
-    if (!data.information?.length && data.results.length) lines.push(data.results[0].follow_up + ' Include the symptom again in your reply; this prototype does not remember medical history.');
-    lines.push(data.disclaimer);
-    return lines.join('\n\n');
-}
+function formatResult(data){return formatLocalized(data,document.getElementById('mediguideLanguage')?.value||'en');}
+function addLanguagePicker(anchor,callback){const select=document.createElement('select');select.id='mediguideLanguage';select.setAttribute('aria-label','Information language');for(const [v,t] of [['en','English'],['tl','Tagalog'],['ceb','Bisaya']])select.add(new Option(t,v));select.onchange=callback;anchor.parentElement.append(select);return select;}
 function renderText(element,text) {
     for (const part of text.split(/(https:\/\/medlineplus\.gov\/(?:[a-z]+\.html|ency\/article\/[0-9]+\.htm))/g)) {
         if (/^https:\/\/medlineplus\.gov\/(?:[a-z]+\.html|ency\/article\/[0-9]+\.htm)$/.test(part)) {
@@ -172,9 +166,18 @@ document.addEventListener('DOMContentLoaded', async () => {
             const search = document.getElementById('librarySearch'), category = document.getElementById('libraryCategory');
             const prev = document.getElementById('libraryPrev'), next = document.getElementById('libraryNext');
             const count = document.getElementById('libraryCount'), pageLabel = document.getElementById('libraryPage');
-            const pageSize = 24; let page = 0;
+            const pageSize = 24; let page = 0; const picker=addLanguagePicker(category,()=>drawLibrary());
             for (const name of [...new Set(symptoms.map(s=>s.category))].sort()) category.add(new Option(name,name));
             function element(tag, value) { const el=document.createElement(tag); el.textContent=value; return el; }
+            const libraryDialog = document.createElement('dialog');
+            libraryDialog.className = 'symptom-result-modal library-info-modal';
+            libraryDialog.setAttribute('aria-labelledby','library-modal-title');
+            libraryDialog.innerHTML = `<header class="symptom-modal-header"><div><p id="library-modal-category"></p><h2 id="library-modal-title"></h2></div><button type="button" class="symptom-modal-x">×</button></header><div class="symptom-modal-body library-modal-content"></div><footer class="symptom-modal-footer"><button type="button" class="symptom-modal-done"></button></footer>`;
+            document.body.append(libraryDialog);
+            const closeLibrary = () => libraryDialog.close();
+            libraryDialog.querySelector('.symptom-modal-x').onclick = closeLibrary;
+            libraryDialog.querySelector('.symptom-modal-done').onclick = closeLibrary;
+            libraryDialog.addEventListener('click', e => { if(e.target === libraryDialog) { const b=libraryDialog.getBoundingClientRect(); if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom) closeLibrary(); } });
             function drawLibrary() {
                 const q=search.value.trim().toLowerCase();
                 const filtered=symptoms.filter(s=>(!category.value||s.category===category.value)&&[s.en,s.tl,s.ceb].some(v=>v.toLowerCase().includes(q)));
@@ -186,13 +189,23 @@ document.addEventListener('DOMContentLoaded', async () => {
                 for (const s of filtered.slice(page*pageSize,(page+1)*pageSize)) {
                     const card=element('article',''); card.className='tip-card';
                     const label=element('span',s.category); label.className='tip-number';
-                    const heading=element('h2',s.en.charAt(0).toUpperCase()+s.en.slice(1));
+                    const l=picker.value,h=uiLanguages[l],d=s.localized?.[l]; const heading=element('h2',s[l]);
                     const names=element('p',`Tagalog: ${s.tl} • Bisaya: ${s.ceb}`);
-                    const detail=element('details',''); detail.append(element('summary','View information'));
-                    detail.append(element('p',s.description),element('p','Draft educational entry — not clinically reviewed.'));
-                    for(const [label,value] of [['Possible contributing factors',s.causes.join(' • ')],['What you can do',s.self_care.join(' • ')],['Medication information',s.medication],['When to seek care',s.warning_signs],['Follow-up',s.follow_up]]) detail.append(element('h3',label),element('p',value));
-                    const link=element('a','Medical reference / search'); link.href=s.source; link.target='_blank'; link.rel='noopener noreferrer'; detail.append(link);
-                    card.append(label,heading,names,detail); library.append(card);
+                    const detail=element('div',''); detail.className='library-detail-content';
+                    detail.append(element('p',d?.description||h[10]));
+                    for(const [label,value] of (d?[[h[1],d.causes.join(' • ')],[h[2],d.self_care.join(' • ')],[h[3],d.medication],[h[4],d.warning_signs]]:[])) detail.append(element('h3',label),element('p',value));
+                    const link=element('a',h[5]); link.href=s.source; link.target='_blank'; link.rel='noopener noreferrer'; detail.append(link,element('p',h[7]));
+                    const view=element('button',h[11]); view.type='button'; view.className='library-view-button'; view.setAttribute('aria-haspopup','dialog');
+                    view.onclick=()=>{
+                        const closeLabel=({en:'Close',tl:'Isara',ceb:'Isira'})[l]||'Close';
+                        libraryDialog.querySelector('#library-modal-title').textContent=s[l];
+                        libraryDialog.querySelector('#library-modal-category').textContent=s.category;
+                        libraryDialog.querySelector('.symptom-modal-x').setAttribute('aria-label',closeLabel);
+                        libraryDialog.querySelector('.symptom-modal-done').textContent=closeLabel;
+                        const body=libraryDialog.querySelector('.symptom-modal-body'); body.replaceChildren(detail.cloneNode(true));
+                        libraryDialog.showModal(); body.scrollTop=0;
+                    };
+                    card.append(label,heading,names,view); library.append(card);
                 }
             }
             search.oninput=category.onchange=()=>{page=0;drawLibrary();};
@@ -210,8 +223,38 @@ document.addEventListener('DOMContentLoaded', async () => {
                 c.onchange=()=>{if(c.checked) selected.add(s.id); else selected.delete(s.id); count();};
                 t.textContent=s.en; const small=document.createElement('small'); small.textContent=s.tl+' / '+s.ceb; t.append(small); l.append(c,t); choices.append(l);
               } count(); }
-            search.oninput=draw; category.onchange=draw; draw();
-            document.getElementById('checker').addEventListener('submit',async e=>{e.preventDefault(); try {const r=await fetch('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({symptoms:[...selected]})}); if(!r.ok) throw Error(); result.replaceChildren(); renderText(result,formatResult(await r.json()));} catch {result.textContent='Service unavailable. No assessment performed.';}});
+            addLanguagePicker(category,()=>draw()); search.oninput=draw; category.onchange=draw; draw();
+            const form = document.getElementById('checker');
+            const dialog = document.createElement('dialog');
+            dialog.className = 'symptom-result-modal';
+            dialog.setAttribute('aria-labelledby', 'symptom-modal-title');
+            dialog.innerHTML = `<header class="symptom-modal-header"><div><h2 id="symptom-modal-title">Symptom Results</h2><p id="symptom-modal-count"></p></div><button type="button" class="symptom-modal-x" aria-label="Close">×</button></header><div class="symptom-modal-body"></div><footer class="symptom-modal-footer"><button type="button" class="symptom-modal-done">Done</button></footer>`;
+            result.parentNode.insertBefore(dialog, result);
+            dialog.querySelector('.symptom-modal-body').append(result);
+            const close = () => dialog.close();
+            dialog.querySelector('.symptom-modal-x').onclick = close;
+            dialog.querySelector('.symptom-modal-done').onclick = close;
+            dialog.addEventListener('click', e => { if(e.target === dialog) { const b=dialog.getBoundingClientRect(); if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom) close(); } });
+            let requestId=0;
+            form.addEventListener('submit', async e => {
+                e.preventDefault();
+                const id=++requestId, lang=document.getElementById('mediguideLanguage')?.value||'en';
+                const labels=({en:['Symptom Results','selected symptoms','Done','Close','Loading information…','Select at least one symptom.','Service unavailable. No assessment performed.'],tl:['Impormasyon sa sintomas','napiling sintomas','Tapos','Isara','Kinukuha ang impormasyon…','Pumili ng kahit isang sintomas.','Hindi makakonekta sa serbisyo. Walang assessment na nagawa.'],ceb:['Impormasyon sa sintomas','napiling sintomas','Human','Isira','Gikuha ang impormasyon…','Pagpili og bisan usa ka sintomas.','Dili makakonekta sa serbisyo. Walay assessment nga nahimo.']})[lang];
+                dialog.querySelector('h2').textContent=labels[0];
+                dialog.querySelector('#symptom-modal-count').textContent=`${selected.size} ${labels[1]}`;
+                dialog.querySelector('.symptom-modal-done').textContent=labels[2];
+                dialog.querySelector('.symptom-modal-x').setAttribute('aria-label',labels[3]);
+                result.textContent=selected.size?labels[4]:labels[5];
+                if(!dialog.open) dialog.showModal();
+                dialog.querySelector('.symptom-modal-body').scrollTop=0;
+                if(!selected.size) return;
+                try {
+                    const r=await fetch('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({symptoms:[...selected]})});
+                    if(!r.ok) throw Error();
+                    const data=await r.json(); if(id!==requestId) return;
+                    result.replaceChildren(); renderText(result,formatLocalized(data,lang));
+                } catch {if(id===requestId) result.textContent=labels[6];}
+            });
         }
     } catch { (library || result).textContent='Unable to load the Prolog service.'; }
 });
